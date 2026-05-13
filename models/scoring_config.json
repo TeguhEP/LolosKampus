@@ -1,0 +1,142 @@
+{
+  "UTBK_2026": {
+    "mean": 554.03,
+    "std": 74.6,
+    "n_hadir": 909654,
+    "pct_lulus": 0.2939,
+    "threshold_lulus": 594.47,
+    "source": "Predicted from UTBK 2023\u20132025",
+    "reference": {
+      "2023": {
+        "mean": 535.0,
+        "max": 827.94
+      },
+      "2024": {
+        "mean": 548.96,
+        "max": 859.13,
+        "itb_avg": 718.73,
+        "ui_avg": 704.83
+      },
+      "2025": {
+        "mean": 545.78,
+        "max": 819.85,
+        "min": 200.0,
+        "n": 860976,
+        "n_lulus": 253421
+      }
+    }
+  },
+  "BOBOT_SUBTES": {
+    "penalaran_umum": 0.175,
+    "pengetahuan_umum": 0.125,
+    "bacaan_menulis": 0.15,
+    "kuantitatif": 0.15,
+    "literasi_indo": 0.15,
+    "literasi_inggris": 0.1,
+    "penalaran_mat": 0.15
+  },
+  "SUBTES_LABELS": {
+    "penalaran_umum": "Penalaran Umum (TPS)",
+    "pengetahuan_umum": "Pengetahuan & Pemahaman Umum (TPS)",
+    "bacaan_menulis": "Pemahaman Bacaan & Menulis (TPS)",
+    "kuantitatif": "Pengetahuan Kuantitatif (TPS)",
+    "literasi_indo": "Literasi Bahasa Indonesia",
+    "literasi_inggris": "Literasi Bahasa Inggris",
+    "penalaran_mat": "Penalaran Matematika"
+  },
+  "TREND_ADJ": {
+    "Rising": 0.9,
+    "Stable": 1.0,
+    "Falling": 1.1,
+    "Unknown": 1.0
+  },
+  "TIER_ADJ": {
+    "1": 0.88,
+    "2": 1.0,
+    "3": 1.1
+  },
+  "CHOICE_ORDER_ADJ": {
+    "1": 1.08,
+    "2": 1.0,
+    "3": 0.96,
+    "4": 0.92
+  },
+  "SNBT_CAPACITY_FRACTION": 0.75,
+  "PORTFOLIO_ADJ": {
+    "excellent": 1.25,
+    "good": 1.12,
+    "average": 1.0,
+    "poor": 0.75,
+    "none": 1.0
+  },
+  "SCHOOL_AKREDITASI_ADJ": {
+    "A / Unggul": 1.05,
+    "B / Baik Sekali": 1.02,
+    "C / Baik": 0.99,
+    "Belum Akreditasi": 0.97
+  },
+  "THRESHOLD_SANGAT_AMAN": 1.8,
+  "THRESHOLD_AMAN": 1.3,
+  "THRESHOLD_BERJUANG": 0.7,
+  "JENJANG_TYPE": {
+    "Sarjana": "akademik",
+    "Sarjana Terapan": "vokasi_d4",
+    "Diploma Empat": "vokasi_d4",
+    "D4": "vokasi_d4",
+    "Diploma Tiga": "vokasi_d3",
+    "Diploma 3": "vokasi_d3",
+    "D3": "vokasi_d3",
+    "Diploma Dua": "vokasi_d2",
+    "Diploma Satu": "vokasi_d1"
+  },
+  "PORTFOLIO_KEYWORDS": [
+    "olahraga",
+    "seni rupa",
+    "desain",
+    "kriya",
+    "seni tari",
+    "tari",
+    "seni musik",
+    "musik",
+    "karawitan",
+    "etnomusikologi",
+    "teater",
+    "fotografi",
+    "film",
+    "televisi",
+    "pedalangan",
+    "sendratasik",
+    "seni pertunjukan",
+    "pendidikan seni",
+    "keolahragaan",
+    "ilmu keolahragaan",
+    "pendidikan jasmani",
+    "pjkr"
+  ],
+  "STATUS_CONFIG": {
+    "SANGAT AMAN": {
+      "emoji": "\ud83d\udfe2",
+      "prob_min": 75,
+      "desc": "Peluang masuk sangat tinggi (\u226575%)",
+      "advice": "Pilihan sangat aman \u2014 jaminan lolos"
+    },
+    "AMAN": {
+      "emoji": "\u2705",
+      "prob_min": 60,
+      "desc": "Peluang masuk tinggi (60\u201375%)",
+      "advice": "Pilihan utama yang realistis"
+    },
+    "BERJUANG": {
+      "emoji": "\u26a1",
+      "prob_min": 35,
+      "desc": "Peluang sedang (35\u201360%)",
+      "advice": "Masih realistis tapi perlu usaha"
+    },
+    "GAMBLING": {
+      "emoji": "\ud83c\udfb2",
+      "prob_min": 0,
+      "desc": "Peluang rendah (<35%)",
+      "advice": "Pilihan impian / long shot"
+    }
+  }
+}

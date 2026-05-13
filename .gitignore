@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.virtual_documents/
+
+# Data files (large)
+data/raw/
+data/external/
+*.parquet
+*.csv
+*.pkl
+*.pickle
+
+# Keep app data
+!data/app/*.parquet
+!data/app/*.json
+!data/app/*.csv
+
+# Environment
+.env
+.venv/
+env/
+venv/
+anaconda_projects/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Models (large)
+models/*.pkl
+models/*.joblib
+
+# Reports images (optional keep)
+# reports/
+
+# Temp
+*.tmp
+*.log

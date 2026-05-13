@@ -1,0 +1,234 @@
+{
+  "UTBK_2026": {
+    "mean": 554.03,
+    "std": 74.6,
+    "n_hadir": 909654,
+    "pct_lulus": 0.2939,
+    "threshold_lulus": 594.47,
+    "source": "Predicted from UTBK 2023\u20132025",
+    "reference": {
+      "2023": {
+        "mean": 535.0,
+        "max": 827.94
+      },
+      "2024": {
+        "mean": 548.96,
+        "max": 859.13,
+        "itb_avg": 718.73,
+        "ui_avg": 704.83
+      },
+      "2025": {
+        "mean": 545.78,
+        "max": 819.85,
+        "min": 200.0,
+        "n": 860976,
+        "n_lulus": 253421
+      }
+    }
+  },
+  "MEAN_2026": 554.03,
+  "STD_2026": 74.6,
+  "NILAI_RANGE_MIN": 400,
+  "NILAI_RANGE_MAX": 820,
+  "NILAI_STEP": 5,
+  "THRESHOLD_SANGAT_AMAN": 75.0,
+  "THRESHOLD_AMAN": 60.0,
+  "THRESHOLD_BERJUANG": 35.0,
+  "CHOICE_ORDER_ADJ": {
+    "1": 1.08,
+    "2": 1.0,
+    "3": 0.96,
+    "4": 0.92
+  },
+  "PORTFOLIO_ADJ": {
+    "excellent": 1.25,
+    "good": 1.12,
+    "average": 1.0,
+    "poor": 0.75,
+    "none": 1.0
+  },
+  "SCHOOL_ADJ": {
+    "A / Unggul": 1.05,
+    "B / Baik Sekali": 1.02,
+    "C / Baik": 0.99,
+    "Belum Akreditasi": 0.97
+  },
+  "STATUS_CONFIG": {
+    "SANGAT AMAN": {
+      "emoji": "\ud83d\udfe2",
+      "color": "#0F6E56"
+    },
+    "AMAN": {
+      "emoji": "\u2705",
+      "color": "#1D9E75"
+    },
+    "BERJUANG": {
+      "emoji": "\u26a1",
+      "color": "#BA7517"
+    },
+    "GAMBLING": {
+      "emoji": "\ud83c\udfb2",
+      "color": "#D85A30"
+    }
+  },
+  "PORTFOLIO_KEYWORDS": [
+    "olahraga",
+    "seni rupa",
+    "desain",
+    "kriya",
+    "seni tari",
+    "tari",
+    "seni musik",
+    "musik",
+    "karawitan",
+    "etnomusikologi",
+    "teater",
+    "fotografi",
+    "film",
+    "televisi",
+    "pedalangan",
+    "sendratasik",
+    "seni pertunjukan",
+    "pendidikan seni",
+    "keolahragaan",
+    "ilmu keolahragaan",
+    "pendidikan jasmani",
+    "pjkr"
+  ],
+  "JENJANG_TYPE": {
+    "Sarjana": "akademik",
+    "Sarjana Terapan": "vokasi_d4",
+    "Diploma Empat": "vokasi_d4",
+    "D4": "vokasi_d4",
+    "Diploma Tiga": "vokasi_d3",
+    "Diploma 3": "vokasi_d3",
+    "D3": "vokasi_d3",
+    "Diploma Dua": "vokasi_d2",
+    "Diploma Satu": "vokasi_d1"
+  },
+  "SUBTES_WEIGHT_PROFILES": {
+    "saintek_teknik": {
+      "kuantitatif": 0.25,
+      "penalaran_mat": 0.25,
+      "penalaran_umum": 0.15,
+      "bacaan_menulis": 0.1,
+      "pengetahuan_umum": 0.1,
+      "literasi_indo": 0.05,
+      "literasi_inggris": 0.1
+    },
+    "saintek_kedokteran": {
+      "kuantitatif": 0.2,
+      "penalaran_mat": 0.2,
+      "penalaran_umum": 0.2,
+      "bacaan_menulis": 0.1,
+      "pengetahuan_umum": 0.1,
+      "literasi_indo": 0.1,
+      "literasi_inggris": 0.1
+    },
+    "saintek_sains": {
+      "penalaran_mat": 0.25,
+      "kuantitatif": 0.2,
+      "penalaran_umum": 0.2,
+      "bacaan_menulis": 0.1,
+      "pengetahuan_umum": 0.1,
+      "literasi_indo": 0.05,
+      "literasi_inggris": 0.1
+    },
+    "saintek_pertanian": {
+      "penalaran_umum": 0.2,
+      "penalaran_mat": 0.2,
+      "kuantitatif": 0.15,
+      "bacaan_menulis": 0.1,
+      "pengetahuan_umum": 0.15,
+      "literasi_indo": 0.1,
+      "literasi_inggris": 0.1
+    },
+    "soshum_hukum": {
+      "penalaran_umum": 0.25,
+      "bacaan_menulis": 0.2,
+      "literasi_indo": 0.2,
+      "pengetahuan_umum": 0.2,
+      "kuantitatif": 0.05,
+      "literasi_inggris": 0.05,
+      "penalaran_mat": 0.05
+    },
+    "soshum_ekonomi": {
+      "kuantitatif": 0.25,
+      "penalaran_umum": 0.2,
+      "bacaan_menulis": 0.1,
+      "pengetahuan_umum": 0.1,
+      "literasi_indo": 0.1,
+      "literasi_inggris": 0.1,
+      "penalaran_mat": 0.15
+    },
+    "soshum_sosial": {
+      "penalaran_umum": 0.25,
+      "pengetahuan_umum": 0.2,
+      "literasi_indo": 0.2,
+      "bacaan_menulis": 0.15,
+      "literasi_inggris": 0.1,
+      "kuantitatif": 0.05,
+      "penalaran_mat": 0.05
+    },
+    "soshum_psikologi": {
+      "penalaran_umum": 0.25,
+      "bacaan_menulis": 0.15,
+      "pengetahuan_umum": 0.15,
+      "literasi_indo": 0.15,
+      "kuantitatif": 0.15,
+      "literasi_inggris": 0.1,
+      "penalaran_mat": 0.05
+    },
+    "soshum_humaniora": {
+      "bacaan_menulis": 0.25,
+      "literasi_indo": 0.25,
+      "penalaran_umum": 0.2,
+      "pengetahuan_umum": 0.15,
+      "literasi_inggris": 0.05,
+      "kuantitatif": 0.05,
+      "penalaran_mat": 0.05
+    },
+    "soshum_pendidikan": {
+      "penalaran_umum": 0.25,
+      "bacaan_menulis": 0.2,
+      "literasi_indo": 0.2,
+      "pengetahuan_umum": 0.2,
+      "literasi_inggris": 0.05,
+      "kuantitatif": 0.05,
+      "penalaran_mat": 0.05
+    },
+    "default": {
+      "penalaran_umum": 0.175,
+      "pengetahuan_umum": 0.125,
+      "bacaan_menulis": 0.15,
+      "kuantitatif": 0.15,
+      "literasi_indo": 0.15,
+      "literasi_inggris": 0.1,
+      "penalaran_mat": 0.15
+    }
+  },
+  "PRODI_GENDER_RESTRICTION": {
+    "perempuan_only": [
+      "kebidanan",
+      "d3 kebidanan",
+      "d4 kebidanan",
+      "diii kebidanan"
+    ],
+    "perempuan_warn": [
+      "kebidanan",
+      "pendidikan kesejahteraan keluarga",
+      "tata busana",
+      "tata rias",
+      "tata boga"
+    ]
+  },
+  "SUBTES_LABELS": {
+    "penalaran_umum": "Penalaran Umum (TPS)",
+    "pengetahuan_umum": "Pengetahuan & Pemahaman Umum (TPS)",
+    "bacaan_menulis": "Pemahaman Bacaan & Menulis (TPS)",
+    "kuantitatif": "Pengetahuan Kuantitatif (TPS)",
+    "literasi_indo": "Literasi Bahasa Indonesia",
+    "literasi_inggris": "Literasi Bahasa Inggris",
+    "penalaran_mat": "Penalaran Matematika"
+  }
+}

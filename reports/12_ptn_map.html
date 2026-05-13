@@ -1,0 +1,2625 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9a2b8403de11f68325a5ec05dc24b92b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9a2b8403de11f68325a5ec05dc24b92b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9a2b8403de11f68325a5ec05dc24b92b = L.map(
+                "map_9a2b8403de11f68325a5ec05dc24b92b",
+                {
+                    center: [-2.5, 118.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_12d39e530f6a617d35410589e7426a9c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_12d39e530f6a617d35410589e7426a9c.addTo(map_9a2b8403de11f68325a5ec05dc24b92b);
+        
+    
+            var feature_group_6eedf7a432c80777fd5835bd732bb2c7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_51153efb39bddfa0704f05170a97dcf7 = L.circleMarker(
+                [-6.361, 106.831],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_a53742fa8fb3df6fcb708a3180047a25 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_fa1a801096f51f1f1e30c626f19f64a0 = $(`<div id="html_fa1a801096f51f1f1e30c626f19f64a0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Indonesia</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 71<br>           <b>Daya Tampung</b> : 2,852<br>           <b>Peminat 2025</b> : 84,058<br>           <b>Acceptance</b>   : 3.4%<br>           <b>Avg Rasio</b>    : 29.3x<br>           <b>Avg PG Est</b>   : 714         </div></div>`)[0];
+                popup_a53742fa8fb3df6fcb708a3180047a25.setContent(html_fa1a801096f51f1f1e30c626f19f64a0);
+            
+        
+
+        circle_marker_51153efb39bddfa0704f05170a97dcf7.bindPopup(popup_a53742fa8fb3df6fcb708a3180047a25)
+        ;
+
+        
+    
+    
+            circle_marker_51153efb39bddfa0704f05170a97dcf7.bindTooltip(
+                `<div>
+                     Universitas Indonesia | DT:2,852 | PG:714
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_93a7426906d51ceea2f48d793d63d32b = L.circleMarker(
+                [-6.891, 107.61],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_235904621b2c6aa80fae388db631ca79 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4579ac676d5947510d141d828b2135d0 = $(`<div id="html_4579ac676d5947510d141d828b2135d0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Institut Teknologi Bandung</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 24<br>           <b>Daya Tampung</b> : 1,528<br>           <b>Peminat 2025</b> : 32,451<br>           <b>Acceptance</b>   : 4.7%<br>           <b>Avg Rasio</b>    : 19.8x<br>           <b>Avg PG Est</b>   : 723         </div></div>`)[0];
+                popup_235904621b2c6aa80fae388db631ca79.setContent(html_4579ac676d5947510d141d828b2135d0);
+            
+        
+
+        circle_marker_93a7426906d51ceea2f48d793d63d32b.bindPopup(popup_235904621b2c6aa80fae388db631ca79)
+        ;
+
+        
+    
+    
+            circle_marker_93a7426906d51ceea2f48d793d63d32b.bindTooltip(
+                `<div>
+                     Institut Teknologi Bandung | DT:1,528 | PG:723
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5df58611bddd917f5bd0907f1e091121 = L.circleMarker(
+                [-6.924, 107.771],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_56255640210c057c2ee230106c2f26a6 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_428c5f9c020d5d70e71cca8f675c27e6 = $(`<div id="html_428c5f9c020d5d70e71cca8f675c27e6" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Padjadjaran</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 73<br>           <b>Daya Tampung</b> : 3,168<br>           <b>Peminat 2025</b> : 84,390<br>           <b>Acceptance</b>   : 3.8%<br>           <b>Avg Rasio</b>    : 30.7x<br>           <b>Avg PG Est</b>   : 686         </div></div>`)[0];
+                popup_56255640210c057c2ee230106c2f26a6.setContent(html_428c5f9c020d5d70e71cca8f675c27e6);
+            
+        
+
+        circle_marker_5df58611bddd917f5bd0907f1e091121.bindPopup(popup_56255640210c057c2ee230106c2f26a6)
+        ;
+
+        
+    
+    
+            circle_marker_5df58611bddd917f5bd0907f1e091121.bindTooltip(
+                `<div>
+                     Universitas Padjadjaran | DT:3,168 | PG:686
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eddccd0db16a6f75702f59f2517d048c = L.circleMarker(
+                [-6.56, 106.729],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_108647cc157fdd62f985ba3939caf1c4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_6aaec8d36d9984cd978c6eabac0e0e32 = $(`<div id="html_6aaec8d36d9984cd978c6eabac0e0e32" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Institut Pertanian Bogor</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 68<br>           <b>Daya Tampung</b> : 2,457<br>           <b>Peminat 2025</b> : 64,035<br>           <b>Acceptance</b>   : 3.8%<br>           <b>Avg Rasio</b>    : 25.0x<br>           <b>Avg PG Est</b>   : 685         </div></div>`)[0];
+                popup_108647cc157fdd62f985ba3939caf1c4.setContent(html_6aaec8d36d9984cd978c6eabac0e0e32);
+            
+        
+
+        circle_marker_eddccd0db16a6f75702f59f2517d048c.bindPopup(popup_108647cc157fdd62f985ba3939caf1c4)
+        ;
+
+        
+    
+    
+            circle_marker_eddccd0db16a6f75702f59f2517d048c.bindTooltip(
+                `<div>
+                     Institut Pertanian Bogor | DT:2,457 | PG:685
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_890befcdd69e3795d26e8ff70496cd61 = L.circleMarker(
+                [-7.558, 110.857],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_4b47fb7fc2c57a39529da05262cbee9d = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a5626083834ed78c8414d00bc4e42e6c = $(`<div id="html_a5626083834ed78c8414d00bc4e42e6c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sebelas Maret</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 87<br>           <b>Daya Tampung</b> : 3,304<br>           <b>Peminat 2025</b> : 67,105<br>           <b>Acceptance</b>   : 4.9%<br>           <b>Avg Rasio</b>    : 20.2x<br>           <b>Avg PG Est</b>   : 675         </div></div>`)[0];
+                popup_4b47fb7fc2c57a39529da05262cbee9d.setContent(html_a5626083834ed78c8414d00bc4e42e6c);
+            
+        
+
+        circle_marker_890befcdd69e3795d26e8ff70496cd61.bindPopup(popup_4b47fb7fc2c57a39529da05262cbee9d)
+        ;
+
+        
+    
+    
+            circle_marker_890befcdd69e3795d26e8ff70496cd61.bindTooltip(
+                `<div>
+                     Universitas Sebelas Maret | DT:3,304 | PG:675
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f13bd3323ba769fafbecb717c44bb2c5 = L.circleMarker(
+                [-7.052, 110.438],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_5f79d0f8d9855664181ff74d52824aee = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4bfda30ca145e8132c8af2b1a6e507ea = $(`<div id="html_4bfda30ca145e8132c8af2b1a6e507ea" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Diponegoro</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 69<br>           <b>Daya Tampung</b> : 4,580<br>           <b>Peminat 2025</b> : 84,514<br>           <b>Acceptance</b>   : 5.4%<br>           <b>Avg Rasio</b>    : 19.0x<br>           <b>Avg PG Est</b>   : 696         </div></div>`)[0];
+                popup_5f79d0f8d9855664181ff74d52824aee.setContent(html_4bfda30ca145e8132c8af2b1a6e507ea);
+            
+        
+
+        circle_marker_f13bd3323ba769fafbecb717c44bb2c5.bindPopup(popup_5f79d0f8d9855664181ff74d52824aee)
+        ;
+
+        
+    
+    
+            circle_marker_f13bd3323ba769fafbecb717c44bb2c5.bindTooltip(
+                `<div>
+                     Universitas Diponegoro | DT:4,580 | PG:696
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f68d5376b2ecbb7b224cc050f0be9a0 = L.circleMarker(
+                [-7.771, 110.378],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_46d1cf7a8f212a5889550767a7cf1a5c = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d7e7115f77aeff1f70b569571b5b12f0 = $(`<div id="html_d7e7115f77aeff1f70b569571b5b12f0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Gadjah Mada</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 93<br>           <b>Daya Tampung</b> : 2,837<br>           <b>Peminat 2025</b> : 89,295<br>           <b>Acceptance</b>   : 3.2%<br>           <b>Avg Rasio</b>    : 32.1x<br>           <b>Avg PG Est</b>   : 685         </div></div>`)[0];
+                popup_46d1cf7a8f212a5889550767a7cf1a5c.setContent(html_d7e7115f77aeff1f70b569571b5b12f0);
+            
+        
+
+        circle_marker_0f68d5376b2ecbb7b224cc050f0be9a0.bindPopup(popup_46d1cf7a8f212a5889550767a7cf1a5c)
+        ;
+
+        
+    
+    
+            circle_marker_0f68d5376b2ecbb7b224cc050f0be9a0.bindTooltip(
+                `<div>
+                     Universitas Gadjah Mada | DT:2,837 | PG:685
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c9d012cc7c94f4be2674d46a5d9645af = L.circleMarker(
+                [-7.951, 112.614],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_c0dcbf54ed67dc6b4d5f59e0bc693e94 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_9b885883a4ed9398c21c5e1a2eca2a51 = $(`<div id="html_9b885883a4ed9398c21c5e1a2eca2a51" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Brawijaya</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 82<br>           <b>Daya Tampung</b> : 5,467<br>           <b>Peminat 2025</b> : 68,053<br>           <b>Acceptance</b>   : 8.0%<br>           <b>Avg Rasio</b>    : 12.2x<br>           <b>Avg PG Est</b>   : 669         </div></div>`)[0];
+                popup_c0dcbf54ed67dc6b4d5f59e0bc693e94.setContent(html_9b885883a4ed9398c21c5e1a2eca2a51);
+            
+        
+
+        circle_marker_c9d012cc7c94f4be2674d46a5d9645af.bindPopup(popup_c0dcbf54ed67dc6b4d5f59e0bc693e94)
+        ;
+
+        
+    
+    
+            circle_marker_c9d012cc7c94f4be2674d46a5d9645af.bindTooltip(
+                `<div>
+                     Universitas Brawijaya | DT:5,467 | PG:669
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e4a394c4124f013a13f782d516519d59 = L.circleMarker(
+                [-7.278, 112.752],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_4d126900eb57b64874ece2fbef039b42 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_24974a035b44aab29cbe77cb078e7605 = $(`<div id="html_24974a035b44aab29cbe77cb078e7605" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Airlangga</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 59<br>           <b>Daya Tampung</b> : 2,603<br>           <b>Peminat 2025</b> : 58,440<br>           <b>Acceptance</b>   : 4.5%<br>           <b>Avg Rasio</b>    : 21.5x<br>           <b>Avg PG Est</b>   : 671         </div></div>`)[0];
+                popup_4d126900eb57b64874ece2fbef039b42.setContent(html_24974a035b44aab29cbe77cb078e7605);
+            
+        
+
+        circle_marker_e4a394c4124f013a13f782d516519d59.bindPopup(popup_4d126900eb57b64874ece2fbef039b42)
+        ;
+
+        
+    
+    
+            circle_marker_e4a394c4124f013a13f782d516519d59.bindTooltip(
+                `<div>
+                     Universitas Airlangga | DT:2,603 | PG:671
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4535e9cf28c4437faa2d1d1db1646468 = L.circleMarker(
+                [-7.282, 112.795],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0F6E56", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_6eedf7a432c80777fd5835bd732bb2c7);
+        
+    
+        var popup_4880a2f3e76674cf1520b6763e769f13 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_666125f60af588b4fd671f5baa9e1695 = $(`<div id="html_666125f60af588b4fd671f5baa9e1695" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Institut Teknologi Sepuluh Nopember</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 1 — Elite<br>           <b>Prodi SNBT</b>   : 57<br>           <b>Daya Tampung</b> : 2,464<br>           <b>Peminat 2025</b> : 37,732<br>           <b>Acceptance</b>   : 6.5%<br>           <b>Avg Rasio</b>    : 16.1x<br>           <b>Avg PG Est</b>   : 688         </div></div>`)[0];
+                popup_4880a2f3e76674cf1520b6763e769f13.setContent(html_666125f60af588b4fd671f5baa9e1695);
+            
+        
+
+        circle_marker_4535e9cf28c4437faa2d1d1db1646468.bindPopup(popup_4880a2f3e76674cf1520b6763e769f13)
+        ;
+
+        
+    
+    
+            circle_marker_4535e9cf28c4437faa2d1d1db1646468.bindTooltip(
+                `<div>
+                     Institut Teknologi Sepuluh Nopember | DT:2,464 | PG:688
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_6eedf7a432c80777fd5835bd732bb2c7.addTo(map_9a2b8403de11f68325a5ec05dc24b92b);
+        
+    
+            var feature_group_3e35d8bbf076ce8280b8449b5cbbbf77 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_8b52f6410c92a96cab32c6fcec3f0a28 = L.circleMarker(
+                [3.566, 98.676],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_11c5e9df43ef4d86feecbaf6c942e1ac = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_591a0da7f88f62718eaffe96351a8e29 = $(`<div id="html_591a0da7f88f62718eaffe96351a8e29" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sumatera Utara</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 60<br>           <b>Daya Tampung</b> : 2,808<br>           <b>Peminat 2025</b> : 50,160<br>           <b>Acceptance</b>   : 5.6%<br>           <b>Avg Rasio</b>    : 17.1x<br>           <b>Avg PG Est</b>   : 650         </div></div>`)[0];
+                popup_11c5e9df43ef4d86feecbaf6c942e1ac.setContent(html_591a0da7f88f62718eaffe96351a8e29);
+            
+        
+
+        circle_marker_8b52f6410c92a96cab32c6fcec3f0a28.bindPopup(popup_11c5e9df43ef4d86feecbaf6c942e1ac)
+        ;
+
+        
+    
+    
+            circle_marker_8b52f6410c92a96cab32c6fcec3f0a28.bindTooltip(
+                `<div>
+                     Universitas Sumatera Utara | DT:2,808 | PG:650
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32554d46ecfc57099bcc9ba8ad3abeab = L.circleMarker(
+                [3.598, 98.678],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_c5b800fa7dc6c86fe903752089fec8fd = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4b1872b70c52bc3ac586775b4e9cd0fa = $(`<div id="html_4b1872b70c52bc3ac586775b4e9cd0fa" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Medan</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 58<br>           <b>Daya Tampung</b> : 6,184<br>           <b>Peminat 2025</b> : 23,919<br>           <b>Acceptance</b>   : 25.9%<br>           <b>Avg Rasio</b>    : 3.7x<br>           <b>Avg PG Est</b>   : 625         </div></div>`)[0];
+                popup_c5b800fa7dc6c86fe903752089fec8fd.setContent(html_4b1872b70c52bc3ac586775b4e9cd0fa);
+            
+        
+
+        circle_marker_32554d46ecfc57099bcc9ba8ad3abeab.bindPopup(popup_c5b800fa7dc6c86fe903752089fec8fd)
+        ;
+
+        
+    
+    
+            circle_marker_32554d46ecfc57099bcc9ba8ad3abeab.bindTooltip(
+                `<div>
+                     Universitas Negeri Medan | DT:6,184 | PG:625
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9a8418cf056630b8267d5e246cc17e51 = L.circleMarker(
+                [0.488, 101.437],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_a230b85111dec599bfd5de05df214fa1 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_64b63ff3bcc0272ef8be16d0ba9a2681 = $(`<div id="html_64b63ff3bcc0272ef8be16d0ba9a2681" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Riau</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 57<br>           <b>Daya Tampung</b> : 2,991<br>           <b>Peminat 2025</b> : 29,114<br>           <b>Acceptance</b>   : 10.3%<br>           <b>Avg Rasio</b>    : 9.4x<br>           <b>Avg PG Est</b>   : 615         </div></div>`)[0];
+                popup_a230b85111dec599bfd5de05df214fa1.setContent(html_64b63ff3bcc0272ef8be16d0ba9a2681);
+            
+        
+
+        circle_marker_9a8418cf056630b8267d5e246cc17e51.bindPopup(popup_a230b85111dec599bfd5de05df214fa1)
+        ;
+
+        
+    
+    
+            circle_marker_9a8418cf056630b8267d5e246cc17e51.bindTooltip(
+                `<div>
+                     Universitas Riau | DT:2,991 | PG:615
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ef15b240acf14334d4517788b8965bd = L.circleMarker(
+                [-0.907, 100.453],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_7cf1f6ebec338f6148e6d8cfc2bc83ba = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a31054acb71fb46ef44c18459d17b099 = $(`<div id="html_a31054acb71fb46ef44c18459d17b099" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Andalas</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 55<br>           <b>Daya Tampung</b> : 3,088<br>           <b>Peminat 2025</b> : 33,015<br>           <b>Acceptance</b>   : 9.4%<br>           <b>Avg Rasio</b>    : 10.8x<br>           <b>Avg PG Est</b>   : 642         </div></div>`)[0];
+                popup_7cf1f6ebec338f6148e6d8cfc2bc83ba.setContent(html_a31054acb71fb46ef44c18459d17b099);
+            
+        
+
+        circle_marker_8ef15b240acf14334d4517788b8965bd.bindPopup(popup_7cf1f6ebec338f6148e6d8cfc2bc83ba)
+        ;
+
+        
+    
+    
+            circle_marker_8ef15b240acf14334d4517788b8965bd.bindTooltip(
+                `<div>
+                     Universitas Andalas | DT:3,088 | PG:642
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_edfb5315a06ef5c385e1b1a6bf5cf1ab = L.circleMarker(
+                [-0.941, 100.373],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_2c9675ce3918d290f1c520a0c4a72150 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1830dc2d66e575db51594a1a257a3eb8 = $(`<div id="html_1830dc2d66e575db51594a1a257a3eb8" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Padang</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 86<br>           <b>Daya Tampung</b> : 4,250<br>           <b>Peminat 2025</b> : 39,381<br>           <b>Acceptance</b>   : 10.8%<br>           <b>Avg Rasio</b>    : 9.9x<br>           <b>Avg PG Est</b>   : 635         </div></div>`)[0];
+                popup_2c9675ce3918d290f1c520a0c4a72150.setContent(html_1830dc2d66e575db51594a1a257a3eb8);
+            
+        
+
+        circle_marker_edfb5315a06ef5c385e1b1a6bf5cf1ab.bindPopup(popup_2c9675ce3918d290f1c520a0c4a72150)
+        ;
+
+        
+    
+    
+            circle_marker_edfb5315a06ef5c385e1b1a6bf5cf1ab.bindTooltip(
+                `<div>
+                     Universitas Negeri Padang | DT:4,250 | PG:635
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eabefb0465937acdbf054acdc4fd6cf7 = L.circleMarker(
+                [-3.043, 104.735],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_4e4f41aa9e5a89f1bc6d7fd2206789da = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a6d5547bc50726d964245c3dbf6bb04c = $(`<div id="html_a6d5547bc50726d964245c3dbf6bb04c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sriwijaya</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 56<br>           <b>Daya Tampung</b> : 3,426<br>           <b>Peminat 2025</b> : 38,473<br>           <b>Acceptance</b>   : 8.9%<br>           <b>Avg Rasio</b>    : 11.0x<br>           <b>Avg PG Est</b>   : 613         </div></div>`)[0];
+                popup_4e4f41aa9e5a89f1bc6d7fd2206789da.setContent(html_a6d5547bc50726d964245c3dbf6bb04c);
+            
+        
+
+        circle_marker_eabefb0465937acdbf054acdc4fd6cf7.bindPopup(popup_4e4f41aa9e5a89f1bc6d7fd2206789da)
+        ;
+
+        
+    
+    
+            circle_marker_eabefb0465937acdbf054acdc4fd6cf7.bindTooltip(
+                `<div>
+                     Universitas Sriwijaya | DT:3,426 | PG:613
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2c684f0be5ee7f13dc04fa696780d871 = L.circleMarker(
+                [-5.366, 105.241],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_f1dbf86d2ae2754fccb36d7e1e69ff77 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3aae6b25c315057b67094bbe9e8fbec3 = $(`<div id="html_3aae6b25c315057b67094bbe9e8fbec3" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Lampung</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 67<br>           <b>Daya Tampung</b> : 4,770<br>           <b>Peminat 2025</b> : 28,947<br>           <b>Acceptance</b>   : 16.5%<br>           <b>Avg Rasio</b>    : 5.9x<br>           <b>Avg PG Est</b>   : 607         </div></div>`)[0];
+                popup_f1dbf86d2ae2754fccb36d7e1e69ff77.setContent(html_3aae6b25c315057b67094bbe9e8fbec3);
+            
+        
+
+        circle_marker_2c684f0be5ee7f13dc04fa696780d871.bindPopup(popup_f1dbf86d2ae2754fccb36d7e1e69ff77)
+        ;
+
+        
+    
+    
+            circle_marker_2c684f0be5ee7f13dc04fa696780d871.bindTooltip(
+                `<div>
+                     Universitas Lampung | DT:4,770 | PG:607
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_438b2e2eb61a96952f16bfc7c9e16449 = L.circleMarker(
+                [-5.365, 105.312],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_0e741fb19b12905859d21925a8bb54d5 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8db3bf0ea988f3197d882def1c1f97bd = $(`<div id="html_8db3bf0ea988f3197d882def1c1f97bd" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Institut Teknologi Sumatera</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 41<br>           <b>Daya Tampung</b> : 3,156<br>           <b>Peminat 2025</b> : 16,178<br>           <b>Acceptance</b>   : 19.5%<br>           <b>Avg Rasio</b>    : 4.6x<br>           <b>Avg PG Est</b>   : 594         </div></div>`)[0];
+                popup_0e741fb19b12905859d21925a8bb54d5.setContent(html_8db3bf0ea988f3197d882def1c1f97bd);
+            
+        
+
+        circle_marker_438b2e2eb61a96952f16bfc7c9e16449.bindPopup(popup_0e741fb19b12905859d21925a8bb54d5)
+        ;
+
+        
+    
+    
+            circle_marker_438b2e2eb61a96952f16bfc7c9e16449.bindTooltip(
+                `<div>
+                     Institut Teknologi Sumatera | DT:3,156 | PG:594
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8672c9e2afac84d8750743fc71dc33a = L.circleMarker(
+                [-6.302, 106.875],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_0a6f4c7045122a4cb579e8ac377c809a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_71ca9670993867c81249db0a4c50479a = $(`<div id="html_71ca9670993867c81249db0a4c50479a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Jakarta</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 79<br>           <b>Daya Tampung</b> : 2,874<br>           <b>Peminat 2025</b> : 61,646<br>           <b>Acceptance</b>   : 4.7%<br>           <b>Avg Rasio</b>    : 22.5x<br>           <b>Avg PG Est</b>   : 629         </div></div>`)[0];
+                popup_0a6f4c7045122a4cb579e8ac377c809a.setContent(html_71ca9670993867c81249db0a4c50479a);
+            
+        
+
+        circle_marker_e8672c9e2afac84d8750743fc71dc33a.bindPopup(popup_0a6f4c7045122a4cb579e8ac377c809a)
+        ;
+
+        
+    
+    
+            circle_marker_e8672c9e2afac84d8750743fc71dc33a.bindTooltip(
+                `<div>
+                     Universitas Negeri Jakarta | DT:2,874 | PG:629
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1a50a975f602ba7422ca338260ff33e = L.circleMarker(
+                [-6.861, 107.592],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_412e4335e8575078cdb3f8b1b5d748ca = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8e5663a1a83494a12f0a85fc56b96655 = $(`<div id="html_8e5663a1a83494a12f0a85fc56b96655" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Pendidikan Indonesia</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 106<br>           <b>Daya Tampung</b> : 5,493<br>           <b>Peminat 2025</b> : 55,504<br>           <b>Acceptance</b>   : 9.9%<br>           <b>Avg Rasio</b>    : 11.3x<br>           <b>Avg PG Est</b>   : 635         </div></div>`)[0];
+                popup_412e4335e8575078cdb3f8b1b5d748ca.setContent(html_8e5663a1a83494a12f0a85fc56b96655);
+            
+        
+
+        circle_marker_d1a50a975f602ba7422ca338260ff33e.bindPopup(popup_412e4335e8575078cdb3f8b1b5d748ca)
+        ;
+
+        
+    
+    
+            circle_marker_d1a50a975f602ba7422ca338260ff33e.bindTooltip(
+                `<div>
+                     Universitas Pendidikan Indonesia | DT:5,493 | PG:635
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3a2754b1dadfff6fa855e06fd0dc1742 = L.circleMarker(
+                [-7.417, 109.234],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_5a057ec7067c53ea32ef5a1e795b5311 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_72d9b194d6f7443afd4a2fa5c2f8cc4d = $(`<div id="html_72d9b194d6f7443afd4a2fa5c2f8cc4d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Jenderal Soedirman</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 47<br>           <b>Daya Tampung</b> : 3,388<br>           <b>Peminat 2025</b> : 29,544<br>           <b>Acceptance</b>   : 11.5%<br>           <b>Avg Rasio</b>    : 9.0x<br>           <b>Avg PG Est</b>   : 619         </div></div>`)[0];
+                popup_5a057ec7067c53ea32ef5a1e795b5311.setContent(html_72d9b194d6f7443afd4a2fa5c2f8cc4d);
+            
+        
+
+        circle_marker_3a2754b1dadfff6fa855e06fd0dc1742.bindPopup(popup_5a057ec7067c53ea32ef5a1e795b5311)
+        ;
+
+        
+    
+    
+            circle_marker_3a2754b1dadfff6fa855e06fd0dc1742.bindTooltip(
+                `<div>
+                     Universitas Jenderal Soedirman | DT:3,388 | PG:619
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_969d512f1ee02300d2ba289d6a343c7c = L.circleMarker(
+                [-7.052, 110.35],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_bdfe4e9e38ecf6866ed54d92271b8e78 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_39356c5b955e4578c812cdf3414d0018 = $(`<div id="html_39356c5b955e4578c812cdf3414d0018" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Semarang</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 75<br>           <b>Daya Tampung</b> : 3,666<br>           <b>Peminat 2025</b> : 38,287<br>           <b>Acceptance</b>   : 9.6%<br>           <b>Avg Rasio</b>    : 10.0x<br>           <b>Avg PG Est</b>   : 639         </div></div>`)[0];
+                popup_bdfe4e9e38ecf6866ed54d92271b8e78.setContent(html_39356c5b955e4578c812cdf3414d0018);
+            
+        
+
+        circle_marker_969d512f1ee02300d2ba289d6a343c7c.bindPopup(popup_bdfe4e9e38ecf6866ed54d92271b8e78)
+        ;
+
+        
+    
+    
+            circle_marker_969d512f1ee02300d2ba289d6a343c7c.bindTooltip(
+                `<div>
+                     Universitas Negeri Semarang | DT:3,666 | PG:639
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_357da429935db6841abba630f05c42c5 = L.circleMarker(
+                [-7.77, 110.386],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_81358ecab3e729edcf4011ddac756541 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_da770cf48b828d5dd3fa3284ee5d2941 = $(`<div id="html_da770cf48b828d5dd3fa3284ee5d2941" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Yogyakarta</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 82<br>           <b>Daya Tampung</b> : 2,581<br>           <b>Peminat 2025</b> : 59,233<br>           <b>Acceptance</b>   : 4.4%<br>           <b>Avg Rasio</b>    : 25.5x<br>           <b>Avg PG Est</b>   : 629         </div></div>`)[0];
+                popup_81358ecab3e729edcf4011ddac756541.setContent(html_da770cf48b828d5dd3fa3284ee5d2941);
+            
+        
+
+        circle_marker_357da429935db6841abba630f05c42c5.bindPopup(popup_81358ecab3e729edcf4011ddac756541)
+        ;
+
+        
+    
+    
+            circle_marker_357da429935db6841abba630f05c42c5.bindTooltip(
+                `<div>
+                     Universitas Negeri Yogyakarta | DT:2,581 | PG:629
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_16e6dc42fa6d923430ffd8d2a96b35cc = L.circleMarker(
+                [-8.168, 113.703],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_fc9da3a4ea36de87f9570bfcae5b36fc = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b3fbbbf7f98d397a75b7306268b2f145 = $(`<div id="html_b3fbbbf7f98d397a75b7306268b2f145" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Jember</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 68<br>           <b>Daya Tampung</b> : 3,770<br>           <b>Peminat 2025</b> : 25,277<br>           <b>Acceptance</b>   : 14.9%<br>           <b>Avg Rasio</b>    : 6.3x<br>           <b>Avg PG Est</b>   : 611         </div></div>`)[0];
+                popup_fc9da3a4ea36de87f9570bfcae5b36fc.setContent(html_b3fbbbf7f98d397a75b7306268b2f145);
+            
+        
+
+        circle_marker_16e6dc42fa6d923430ffd8d2a96b35cc.bindPopup(popup_fc9da3a4ea36de87f9570bfcae5b36fc)
+        ;
+
+        
+    
+    
+            circle_marker_16e6dc42fa6d923430ffd8d2a96b35cc.bindTooltip(
+                `<div>
+                     Universitas Jember | DT:3,770 | PG:611
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa58821d9fce8bce804040f19cf86df9 = L.circleMarker(
+                [-7.966, 112.631],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_8592d9bb8e5d3481f02bc35bd3cf7920 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_bfaf2387424787bdfc679ddcbd891c9a = $(`<div id="html_bfaf2387424787bdfc679ddcbd891c9a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Malang</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 80<br>           <b>Daya Tampung</b> : 4,555<br>           <b>Peminat 2025</b> : 45,792<br>           <b>Acceptance</b>   : 9.9%<br>           <b>Avg Rasio</b>    : 11.4x<br>           <b>Avg PG Est</b>   : 614         </div></div>`)[0];
+                popup_8592d9bb8e5d3481f02bc35bd3cf7920.setContent(html_bfaf2387424787bdfc679ddcbd891c9a);
+            
+        
+
+        circle_marker_fa58821d9fce8bce804040f19cf86df9.bindPopup(popup_8592d9bb8e5d3481f02bc35bd3cf7920)
+        ;
+
+        
+    
+    
+            circle_marker_fa58821d9fce8bce804040f19cf86df9.bindTooltip(
+                `<div>
+                     Universitas Negeri Malang | DT:4,555 | PG:614
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e93dcbd68e08a3b8724b32160e76f04 = L.circleMarker(
+                [-7.311, 112.731],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_c23731e6a89ab026099f7773ce6fa3d0 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_37408c70a3b2a4f1ecd30e005de298d5 = $(`<div id="html_37408c70a3b2a4f1ecd30e005de298d5" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Surabaya</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 119<br>           <b>Daya Tampung</b> : 8,031<br>           <b>Peminat 2025</b> : 66,670<br>           <b>Acceptance</b>   : 12.0%<br>           <b>Avg Rasio</b>    : 8.7x<br>           <b>Avg PG Est</b>   : 634         </div></div>`)[0];
+                popup_c23731e6a89ab026099f7773ce6fa3d0.setContent(html_37408c70a3b2a4f1ecd30e005de298d5);
+            
+        
+
+        circle_marker_5e93dcbd68e08a3b8724b32160e76f04.bindPopup(popup_c23731e6a89ab026099f7773ce6fa3d0)
+        ;
+
+        
+    
+    
+            circle_marker_5e93dcbd68e08a3b8724b32160e76f04.bindTooltip(
+                `<div>
+                     Universitas Negeri Surabaya | DT:8,031 | PG:634
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f3ed9e4c2e05332dcf9e81ed7dd371a = L.circleMarker(
+                [-0.053, 109.336],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_cde5dcaa9f46519ad15767447c7500bb = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a8099171f3ee625fec2330abbc268d8b = $(`<div id="html_a8099171f3ee625fec2330abbc268d8b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Tanjungpura</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 64<br>           <b>Daya Tampung</b> : 3,742<br>           <b>Peminat 2025</b> : 20,328<br>           <b>Acceptance</b>   : 18.4%<br>           <b>Avg Rasio</b>    : 5.1x<br>           <b>Avg PG Est</b>   : 609         </div></div>`)[0];
+                popup_cde5dcaa9f46519ad15767447c7500bb.setContent(html_a8099171f3ee625fec2330abbc268d8b);
+            
+        
+
+        circle_marker_5f3ed9e4c2e05332dcf9e81ed7dd371a.bindPopup(popup_cde5dcaa9f46519ad15767447c7500bb)
+        ;
+
+        
+    
+    
+            circle_marker_5f3ed9e4c2e05332dcf9e81ed7dd371a.bindTooltip(
+                `<div>
+                     Universitas Tanjungpura | DT:3,742 | PG:609
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5787ce1ea950d301607370b5af31ec9 = L.circleMarker(
+                [-3.326, 114.591],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_465a9d7718144fc83941ceeb45f3303a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_07e63609f6b0f42180611405cf0aa782 = $(`<div id="html_07e63609f6b0f42180611405cf0aa782" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Lambung Mangkurat</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 71<br>           <b>Daya Tampung</b> : 3,153<br>           <b>Peminat 2025</b> : 15,370<br>           <b>Acceptance</b>   : 20.5%<br>           <b>Avg Rasio</b>    : 4.2x<br>           <b>Avg PG Est</b>   : 627         </div></div>`)[0];
+                popup_465a9d7718144fc83941ceeb45f3303a.setContent(html_07e63609f6b0f42180611405cf0aa782);
+            
+        
+
+        circle_marker_e5787ce1ea950d301607370b5af31ec9.bindPopup(popup_465a9d7718144fc83941ceeb45f3303a)
+        ;
+
+        
+    
+    
+            circle_marker_e5787ce1ea950d301607370b5af31ec9.bindTooltip(
+                `<div>
+                     Universitas Lambung Mangkurat | DT:3,153 | PG:627
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1c6bb348597737ae8893c1d4cd182f82 = L.circleMarker(
+                [0.444, 117.145],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_216b4a7d915cdae29992b04edc2228f7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_6acfd1c49b3f45c5513e6964baac9354 = $(`<div id="html_6acfd1c49b3f45c5513e6964baac9354" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Mulawarman</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 69<br>           <b>Daya Tampung</b> : 2,909<br>           <b>Peminat 2025</b> : 21,188<br>           <b>Acceptance</b>   : 13.7%<br>           <b>Avg Rasio</b>    : 7.4x<br>           <b>Avg PG Est</b>   : 650         </div></div>`)[0];
+                popup_216b4a7d915cdae29992b04edc2228f7.setContent(html_6acfd1c49b3f45c5513e6964baac9354);
+            
+        
+
+        circle_marker_1c6bb348597737ae8893c1d4cd182f82.bindPopup(popup_216b4a7d915cdae29992b04edc2228f7)
+        ;
+
+        
+    
+    
+            circle_marker_1c6bb348597737ae8893c1d4cd182f82.bindTooltip(
+                `<div>
+                     Universitas Mulawarman | DT:2,909 | PG:650
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9d90e728a087fe088172eb7dfeabde69 = L.circleMarker(
+                [1.137, 116.868],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_f7c781b6cc298797ee90a33893647fed = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_89cf9fc108617bb794d43028f997fcf4 = $(`<div id="html_89cf9fc108617bb794d43028f997fcf4" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Institut Teknologi Kalimantan</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 25<br>           <b>Daya Tampung</b> : 1,307<br>           <b>Peminat 2025</b> : 4,766<br>           <b>Acceptance</b>   : 27.4%<br>           <b>Avg Rasio</b>    : 3.2x<br>           <b>Avg PG Est</b>   : 640         </div></div>`)[0];
+                popup_f7c781b6cc298797ee90a33893647fed.setContent(html_89cf9fc108617bb794d43028f997fcf4);
+            
+        
+
+        circle_marker_9d90e728a087fe088172eb7dfeabde69.bindPopup(popup_f7c781b6cc298797ee90a33893647fed)
+        ;
+
+        
+    
+    
+            circle_marker_9d90e728a087fe088172eb7dfeabde69.bindTooltip(
+                `<div>
+                     Institut Teknologi Kalimantan | DT:1,307 | PG:640
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44996e76546c38b7676131c1d06ae30c = L.circleMarker(
+                [-8.797, 115.168],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_84f0bfb58df3a715cfbd302c3cfb2a98 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_55a056611108ab734fb4b4c8d5bf338a = $(`<div id="html_55a056611108ab734fb4b4c8d5bf338a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Udayana</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 51<br>           <b>Daya Tampung</b> : 3,460<br>           <b>Peminat 2025</b> : 21,694<br>           <b>Acceptance</b>   : 15.9%<br>           <b>Avg Rasio</b>    : 5.9x<br>           <b>Avg PG Est</b>   : 612         </div></div>`)[0];
+                popup_84f0bfb58df3a715cfbd302c3cfb2a98.setContent(html_55a056611108ab734fb4b4c8d5bf338a);
+            
+        
+
+        circle_marker_44996e76546c38b7676131c1d06ae30c.bindPopup(popup_84f0bfb58df3a715cfbd302c3cfb2a98)
+        ;
+
+        
+    
+    
+            circle_marker_44996e76546c38b7676131c1d06ae30c.bindTooltip(
+                `<div>
+                     Universitas Udayana | DT:3,460 | PG:612
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b25895c794b676a211c798bac62e78a1 = L.circleMarker(
+                [-8.583, 116.118],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_991393dd63773e20ec02a25dfd1e6645 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_fefe701f12e770fdcbe0292e7579f78d = $(`<div id="html_fefe701f12e770fdcbe0292e7579f78d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Mataram</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 40<br>           <b>Daya Tampung</b> : 3,095<br>           <b>Peminat 2025</b> : 21,644<br>           <b>Acceptance</b>   : 14.3%<br>           <b>Avg Rasio</b>    : 6.7x<br>           <b>Avg PG Est</b>   : 641         </div></div>`)[0];
+                popup_991393dd63773e20ec02a25dfd1e6645.setContent(html_fefe701f12e770fdcbe0292e7579f78d);
+            
+        
+
+        circle_marker_b25895c794b676a211c798bac62e78a1.bindPopup(popup_991393dd63773e20ec02a25dfd1e6645)
+        ;
+
+        
+    
+    
+            circle_marker_b25895c794b676a211c798bac62e78a1.bindTooltip(
+                `<div>
+                     Universitas Mataram | DT:3,095 | PG:641
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e4d0478740535dcc453972785e2109b0 = L.circleMarker(
+                [-5.133, 119.488],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_0eaec2672a98f18558d0bc72d396f0d6 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_0dd9d7aa5195ca4668e95580c23adccf = $(`<div id="html_0dd9d7aa5195ca4668e95580c23adccf" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Hasanuddin</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 88<br>           <b>Daya Tampung</b> : 5,715<br>           <b>Peminat 2025</b> : 48,207<br>           <b>Acceptance</b>   : 11.9%<br>           <b>Avg Rasio</b>    : 8.3x<br>           <b>Avg PG Est</b>   : 620         </div></div>`)[0];
+                popup_0eaec2672a98f18558d0bc72d396f0d6.setContent(html_0dd9d7aa5195ca4668e95580c23adccf);
+            
+        
+
+        circle_marker_e4d0478740535dcc453972785e2109b0.bindPopup(popup_0eaec2672a98f18558d0bc72d396f0d6)
+        ;
+
+        
+    
+    
+            circle_marker_e4d0478740535dcc453972785e2109b0.bindTooltip(
+                `<div>
+                     Universitas Hasanuddin | DT:5,715 | PG:620
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8bd3fdb0472981670f5b2df8379d3ac0 = L.circleMarker(
+                [-5.142, 119.432],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_eada15e4a7eba263d7d090bb2a525473 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_67b60697dd14660490d18cc6ab347c3a = $(`<div id="html_67b60697dd14660490d18cc6ab347c3a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Makassar</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 98<br>           <b>Daya Tampung</b> : 5,195<br>           <b>Peminat 2025</b> : 30,464<br>           <b>Acceptance</b>   : 17.1%<br>           <b>Avg Rasio</b>    : 5.1x<br>           <b>Avg PG Est</b>   : 624         </div></div>`)[0];
+                popup_eada15e4a7eba263d7d090bb2a525473.setContent(html_67b60697dd14660490d18cc6ab347c3a);
+            
+        
+
+        circle_marker_8bd3fdb0472981670f5b2df8379d3ac0.bindPopup(popup_eada15e4a7eba263d7d090bb2a525473)
+        ;
+
+        
+    
+    
+            circle_marker_8bd3fdb0472981670f5b2df8379d3ac0.bindTooltip(
+                `<div>
+                     Universitas Negeri Makassar | DT:5,195 | PG:624
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fdea332124ec8b0968753547f684d743 = L.circleMarker(
+                [1.494, 124.843],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_7f14d8e3c78d55b581d3c238ef8b7e68 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8db213ff69159b2f884deeb95bc6c813 = $(`<div id="html_8db213ff69159b2f884deeb95bc6c813" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sam Ratulangi</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 50<br>           <b>Daya Tampung</b> : 3,126<br>           <b>Peminat 2025</b> : 9,728<br>           <b>Acceptance</b>   : 32.1%<br>           <b>Avg Rasio</b>    : 2.7x<br>           <b>Avg PG Est</b>   : 657         </div></div>`)[0];
+                popup_7f14d8e3c78d55b581d3c238ef8b7e68.setContent(html_8db213ff69159b2f884deeb95bc6c813);
+            
+        
+
+        circle_marker_fdea332124ec8b0968753547f684d743.bindPopup(popup_7f14d8e3c78d55b581d3c238ef8b7e68)
+        ;
+
+        
+    
+    
+            circle_marker_fdea332124ec8b0968753547f684d743.bindTooltip(
+                `<div>
+                     Universitas Sam Ratulangi | DT:3,126 | PG:657
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74d57cc0875fa534f6dd82a17ffca4b4 = L.circleMarker(
+                [1.339, 124.789],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_b4386101f18f8cf73014af05c9afa2d1 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8f34814ef4feb31482295c1c453a67f8 = $(`<div id="html_8f34814ef4feb31482295c1c453a67f8" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Manado</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 49<br>           <b>Daya Tampung</b> : 1,582<br>           <b>Peminat 2025</b> : 1,793<br>           <b>Acceptance</b>   : 88.2%<br>           <b>Avg Rasio</b>    : 0.9x<br>           <b>Avg PG Est</b>   : 634         </div></div>`)[0];
+                popup_b4386101f18f8cf73014af05c9afa2d1.setContent(html_8f34814ef4feb31482295c1c453a67f8);
+            
+        
+
+        circle_marker_74d57cc0875fa534f6dd82a17ffca4b4.bindPopup(popup_b4386101f18f8cf73014af05c9afa2d1)
+        ;
+
+        
+    
+    
+            circle_marker_74d57cc0875fa534f6dd82a17ffca4b4.bindTooltip(
+                `<div>
+                     Universitas Negeri Manado | DT:1,582 | PG:634
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da0e0337ad05577121df1da225eaddd8 = L.circleMarker(
+                [-0.896, 119.872],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_f68151c7d79d55984113add0f507d789 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_00d077ebfe20f9855b977c1485fdd441 = $(`<div id="html_00d077ebfe20f9855b977c1485fdd441" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Tadulako</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 63<br>           <b>Daya Tampung</b> : 4,439<br>           <b>Peminat 2025</b> : 16,477<br>           <b>Acceptance</b>   : 26.9%<br>           <b>Avg Rasio</b>    : 3.2x<br>           <b>Avg PG Est</b>   : 624         </div></div>`)[0];
+                popup_f68151c7d79d55984113add0f507d789.setContent(html_00d077ebfe20f9855b977c1485fdd441);
+            
+        
+
+        circle_marker_da0e0337ad05577121df1da225eaddd8.bindPopup(popup_f68151c7d79d55984113add0f507d789)
+        ;
+
+        
+    
+    
+            circle_marker_da0e0337ad05577121df1da225eaddd8.bindTooltip(
+                `<div>
+                     Universitas Tadulako | DT:4,439 | PG:624
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e5316c7eb3cc4ed6b8b235bb2774f1c = L.circleMarker(
+                [-3.981, 122.511],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_993d49825267dbe53581c35891d0b071 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_549ca18b7c00f4a0444f1ab5622a91c8 = $(`<div id="html_549ca18b7c00f4a0444f1ab5622a91c8" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Haluoleo</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 78<br>           <b>Daya Tampung</b> : 3,648<br>           <b>Peminat 2025</b> : 17,560<br>           <b>Acceptance</b>   : 20.8%<br>           <b>Avg Rasio</b>    : 4.5x<br>           <b>Avg PG Est</b>   : 617         </div></div>`)[0];
+                popup_993d49825267dbe53581c35891d0b071.setContent(html_549ca18b7c00f4a0444f1ab5622a91c8);
+            
+        
+
+        circle_marker_3e5316c7eb3cc4ed6b8b235bb2774f1c.bindPopup(popup_993d49825267dbe53581c35891d0b071)
+        ;
+
+        
+    
+    
+            circle_marker_3e5316c7eb3cc4ed6b8b235bb2774f1c.bindTooltip(
+                `<div>
+                     Universitas Haluoleo | DT:3,648 | PG:617
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95837e64e2afeff28c5819d94b1ee716 = L.circleMarker(
+                [0.689, 122.451],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_4382f7eb890f8c33fbe03948d69db8cd = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8251df7a8ff08d24f001a499da719714 = $(`<div id="html_8251df7a8ff08d24f001a499da719714" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Negeri Gorontalo</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 64<br>           <b>Daya Tampung</b> : 3,110<br>           <b>Peminat 2025</b> : 10,826<br>           <b>Acceptance</b>   : 28.7%<br>           <b>Avg Rasio</b>    : 3.1x<br>           <b>Avg PG Est</b>   : 620         </div></div>`)[0];
+                popup_4382f7eb890f8c33fbe03948d69db8cd.setContent(html_8251df7a8ff08d24f001a499da719714);
+            
+        
+
+        circle_marker_95837e64e2afeff28c5819d94b1ee716.bindPopup(popup_4382f7eb890f8c33fbe03948d69db8cd)
+        ;
+
+        
+    
+    
+            circle_marker_95837e64e2afeff28c5819d94b1ee716.bindTooltip(
+                `<div>
+                     Universitas Negeri Gorontalo | DT:3,110 | PG:620
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0525663d5c358641432ced5c1c30e007 = L.circleMarker(
+                [-3.695, 128.181],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1D9E75", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_3e35d8bbf076ce8280b8449b5cbbbf77);
+        
+    
+        var popup_a21d85deb9790cec7e9f27d978859505 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f163dfca5a5d04fa4f6660b62657c98c = $(`<div id="html_f163dfca5a5d04fa4f6660b62657c98c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Pattimura</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 2 — Regional<br>           <b>Prodi SNBT</b>   : 82<br>           <b>Daya Tampung</b> : 2,832<br>           <b>Peminat 2025</b> : 5,391<br>           <b>Acceptance</b>   : 52.5%<br>           <b>Avg Rasio</b>    : 1.5x<br>           <b>Avg PG Est</b>   : 616         </div></div>`)[0];
+                popup_a21d85deb9790cec7e9f27d978859505.setContent(html_f163dfca5a5d04fa4f6660b62657c98c);
+            
+        
+
+        circle_marker_0525663d5c358641432ced5c1c30e007.bindPopup(popup_a21d85deb9790cec7e9f27d978859505)
+        ;
+
+        
+    
+    
+            circle_marker_0525663d5c358641432ced5c1c30e007.bindTooltip(
+                `<div>
+                     Universitas Pattimura | DT:2,832 | PG:616
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_3e35d8bbf076ce8280b8449b5cbbbf77.addTo(map_9a2b8403de11f68325a5ec05dc24b92b);
+        
+    
+            var feature_group_07457c20aaf7da9e8bea82c3231970a9 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_5bc50b5466a1c093bf6de405c3923ca9 = L.circleMarker(
+                [-5.573, 95.378],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_96044a32fe9bbef90f95bc0624399484 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_7e7e745285ab2dffbd3a5132842db136 = $(`<div id="html_7e7e745285ab2dffbd3a5132842db136" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Syiah Kuala</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 69<br>           <b>Daya Tampung</b> : 3,392<br>           <b>Peminat 2025</b> : 29,458<br>           <b>Acceptance</b>   : 11.5%<br>           <b>Avg Rasio</b>    : 8.4x<br>           <b>Avg PG Est</b>   : 555         </div></div>`)[0];
+                popup_96044a32fe9bbef90f95bc0624399484.setContent(html_7e7e745285ab2dffbd3a5132842db136);
+            
+        
+
+        circle_marker_5bc50b5466a1c093bf6de405c3923ca9.bindPopup(popup_96044a32fe9bbef90f95bc0624399484)
+        ;
+
+        
+    
+    
+            circle_marker_5bc50b5466a1c093bf6de405c3923ca9.bindTooltip(
+                `<div>
+                     Universitas Syiah Kuala | DT:3,392 | PG:555
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7ad22b2ffa96d913a4bf8d3e864b170 = L.circleMarker(
+                [5.166, 97.076],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_e54f6ff32b8f70e618a4b29fb00314ff = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_0115d1f4d4ce3646e75fb414004a87a9 = $(`<div id="html_0115d1f4d4ce3646e75fb414004a87a9" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Malikussaleh</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 38<br>           <b>Daya Tampung</b> : 2,908<br>           <b>Peminat 2025</b> : 6,757<br>           <b>Acceptance</b>   : 43.0%<br>           <b>Avg Rasio</b>    : 2.1x<br>           <b>Avg PG Est</b>   : 582         </div></div>`)[0];
+                popup_e54f6ff32b8f70e618a4b29fb00314ff.setContent(html_0115d1f4d4ce3646e75fb414004a87a9);
+            
+        
+
+        circle_marker_e7ad22b2ffa96d913a4bf8d3e864b170.bindPopup(popup_e54f6ff32b8f70e618a4b29fb00314ff)
+        ;
+
+        
+    
+    
+            circle_marker_e7ad22b2ffa96d913a4bf8d3e864b170.bindTooltip(
+                `<div>
+                     Universitas Malikussaleh | DT:2,908 | PG:582
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_97d09516b0c26855003c523f19bde31f = L.circleMarker(
+                [4.161, 96.128],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_ce8317ebe186fabfcead9fa08823a25a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_97f75f36221515660e18387151f253c1 = $(`<div id="html_97f75f36221515660e18387151f253c1" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Teuku Umar</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 27<br>           <b>Daya Tampung</b> : 1,369<br>           <b>Peminat 2025</b> : 2,951<br>           <b>Acceptance</b>   : 46.4%<br>           <b>Avg Rasio</b>    : 1.9x<br>           <b>Avg PG Est</b>   : 564         </div></div>`)[0];
+                popup_ce8317ebe186fabfcead9fa08823a25a.setContent(html_97f75f36221515660e18387151f253c1);
+            
+        
+
+        circle_marker_97d09516b0c26855003c523f19bde31f.bindPopup(popup_ce8317ebe186fabfcead9fa08823a25a)
+        ;
+
+        
+    
+    
+            circle_marker_97d09516b0c26855003c523f19bde31f.bindTooltip(
+                `<div>
+                     Universitas Teuku Umar | DT:1,369 | PG:564
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4f2ff49161f1281efb4c41c69447ce96 = L.circleMarker(
+                [4.528, 97.948],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_9d382e43b0387dc9f390735adccc87af = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_30ffe9528a8bc655435b247f26262413 = $(`<div id="html_30ffe9528a8bc655435b247f26262413" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Samudra</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 34<br>           <b>Daya Tampung</b> : 1,206<br>           <b>Peminat 2025</b> : 3,111<br>           <b>Acceptance</b>   : 38.8%<br>           <b>Avg Rasio</b>    : 2.1x<br>           <b>Avg PG Est</b>   : 568         </div></div>`)[0];
+                popup_9d382e43b0387dc9f390735adccc87af.setContent(html_30ffe9528a8bc655435b247f26262413);
+            
+        
+
+        circle_marker_4f2ff49161f1281efb4c41c69447ce96.bindPopup(popup_9d382e43b0387dc9f390735adccc87af)
+        ;
+
+        
+    
+    
+            circle_marker_4f2ff49161f1281efb4c41c69447ce96.bindTooltip(
+                `<div>
+                     Universitas Samudra | DT:1,206 | PG:568
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24b1aff0ac9e0a405da41420c0e47e8c = L.circleMarker(
+                [5.548, 95.317],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_eccfa4a3f7377a0054b480540d50dee4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_910908a8f898f55e26db94ba777f84bd = $(`<div id="html_910908a8f898f55e26db94ba777f84bd" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isbi Aceh</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 11<br>           <b>Daya Tampung</b> : 194<br>           <b>Peminat 2025</b> : 137<br>           <b>Acceptance</b>   : 141.6%<br>           <b>Avg Rasio</b>    : 0.6x<br>           <b>Avg PG Est</b>   : 535         </div></div>`)[0];
+                popup_eccfa4a3f7377a0054b480540d50dee4.setContent(html_910908a8f898f55e26db94ba777f84bd);
+            
+        
+
+        circle_marker_24b1aff0ac9e0a405da41420c0e47e8c.bindPopup(popup_eccfa4a3f7377a0054b480540d50dee4)
+        ;
+
+        
+    
+    
+            circle_marker_24b1aff0ac9e0a405da41420c0e47e8c.bindTooltip(
+                `<div>
+                     Isbi Aceh | DT:194 | PG:535
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac7080d2abbe1297e56257f56deca4b3 = L.circleMarker(
+                [0.916, 104.456],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_6c19c0847fc82dd75f6b4413aaa61a20 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_dc83b40578d1544adf65fcfd17c98a4b = $(`<div id="html_dc83b40578d1544adf65fcfd17c98a4b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Maritim Raja Ali Haji</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 30<br>           <b>Daya Tampung</b> : 1,222<br>           <b>Peminat 2025</b> : 2,665<br>           <b>Acceptance</b>   : 45.9%<br>           <b>Avg Rasio</b>    : 2.4x<br>           <b>Avg PG Est</b>   : 574         </div></div>`)[0];
+                popup_6c19c0847fc82dd75f6b4413aaa61a20.setContent(html_dc83b40578d1544adf65fcfd17c98a4b);
+            
+        
+
+        circle_marker_ac7080d2abbe1297e56257f56deca4b3.bindPopup(popup_6c19c0847fc82dd75f6b4413aaa61a20)
+        ;
+
+        
+    
+    
+            circle_marker_ac7080d2abbe1297e56257f56deca4b3.bindTooltip(
+                `<div>
+                     Universitas Maritim Raja Ali Haji | DT:1,222 | PG:574
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3748c624121cc50d74741dbbc8dfc0d3 = L.circleMarker(
+                [-0.447, 100.368],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_4b20bbeddb08ba75df0d609bc0fcff03 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4433e880f7bbaf4fd8a3c3bcd20a8a6f = $(`<div id="html_4433e880f7bbaf4fd8a3c3bcd20a8a6f" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isi Padang Panjang</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 22<br>           <b>Daya Tampung</b> : 570<br>           <b>Peminat 2025</b> : 1,260<br>           <b>Acceptance</b>   : 45.2%<br>           <b>Avg Rasio</b>    : 2.3x<br>           <b>Avg PG Est</b>   : 560         </div></div>`)[0];
+                popup_4b20bbeddb08ba75df0d609bc0fcff03.setContent(html_4433e880f7bbaf4fd8a3c3bcd20a8a6f);
+            
+        
+
+        circle_marker_3748c624121cc50d74741dbbc8dfc0d3.bindPopup(popup_4b20bbeddb08ba75df0d609bc0fcff03)
+        ;
+
+        
+    
+    
+            circle_marker_3748c624121cc50d74741dbbc8dfc0d3.bindTooltip(
+                `<div>
+                     Isi Padang Panjang | DT:570 | PG:560
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54a3555717496c7ac0e6bb9c94d9b194 = L.circleMarker(
+                [-1.607, 103.645],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_fdfc36ffd087ee94259c5a378b25ecc5 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_0b5e3ea429a96d192b4e2fe285fee188 = $(`<div id="html_0b5e3ea429a96d192b4e2fe285fee188" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Jambi</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 63<br>           <b>Daya Tampung</b> : 3,573<br>           <b>Peminat 2025</b> : 18,627<br>           <b>Acceptance</b>   : 19.2%<br>           <b>Avg Rasio</b>    : 5.2x<br>           <b>Avg PG Est</b>   : 560         </div></div>`)[0];
+                popup_fdfc36ffd087ee94259c5a378b25ecc5.setContent(html_0b5e3ea429a96d192b4e2fe285fee188);
+            
+        
+
+        circle_marker_54a3555717496c7ac0e6bb9c94d9b194.bindPopup(popup_fdfc36ffd087ee94259c5a378b25ecc5)
+        ;
+
+        
+    
+    
+            circle_marker_54a3555717496c7ac0e6bb9c94d9b194.bindTooltip(
+                `<div>
+                     Universitas Jambi | DT:3,573 | PG:560
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_165a249070d47b3a680ca841b7ed8116 = L.circleMarker(
+                [-3.808, 102.267],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_db380904e7101edb63786a97f62ebfb4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1d9d7a1e7b68f3301f6566bd01ab4d20 = $(`<div id="html_1d9d7a1e7b68f3301f6566bd01ab4d20" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Bengkulu</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 50<br>           <b>Daya Tampung</b> : 2,539<br>           <b>Peminat 2025</b> : 13,352<br>           <b>Acceptance</b>   : 19.0%<br>           <b>Avg Rasio</b>    : 4.8x<br>           <b>Avg PG Est</b>   : 565         </div></div>`)[0];
+                popup_db380904e7101edb63786a97f62ebfb4.setContent(html_1d9d7a1e7b68f3301f6566bd01ab4d20);
+            
+        
+
+        circle_marker_165a249070d47b3a680ca841b7ed8116.bindPopup(popup_db380904e7101edb63786a97f62ebfb4)
+        ;
+
+        
+    
+    
+            circle_marker_165a249070d47b3a680ca841b7ed8116.bindTooltip(
+                `<div>
+                     Universitas Bengkulu | DT:2,539 | PG:565
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b55beb675f7c7376efe481c130832d86 = L.circleMarker(
+                [-2.106, 106.116],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_0a7109ab38d9143343c7995423fe4c77 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4e9738661fff62d40cbe4107b9c5cae2 = $(`<div id="html_4e9738661fff62d40cbe4107b9c5cae2" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Bangka Belitung</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 31<br>           <b>Daya Tampung</b> : 1,251<br>           <b>Peminat 2025</b> : 3,757<br>           <b>Acceptance</b>   : 33.3%<br>           <b>Avg Rasio</b>    : 3.0x<br>           <b>Avg PG Est</b>   : 546         </div></div>`)[0];
+                popup_0a7109ab38d9143343c7995423fe4c77.setContent(html_4e9738661fff62d40cbe4107b9c5cae2);
+            
+        
+
+        circle_marker_b55beb675f7c7376efe481c130832d86.bindPopup(popup_0a7109ab38d9143343c7995423fe4c77)
+        ;
+
+        
+    
+    
+            circle_marker_b55beb675f7c7376efe481c130832d86.bindTooltip(
+                `<div>
+                     Universitas Bangka Belitung | DT:1,251 | PG:546
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e2ddc10856988e871ae8d1d85748d60 = L.circleMarker(
+                [-6.136, 106.149],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_9aaf69941df54926f90f32736e1ab294 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_64c02137fb50bf4bacf915e2b5de60c5 = $(`<div id="html_64c02137fb50bf4bacf915e2b5de60c5" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sultan Ageng Tirtayasa</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 44<br>           <b>Daya Tampung</b> : 5,054<br>           <b>Peminat 2025</b> : 20,427<br>           <b>Acceptance</b>   : 24.7%<br>           <b>Avg Rasio</b>    : 4.6x<br>           <b>Avg PG Est</b>   : 563         </div></div>`)[0];
+                popup_9aaf69941df54926f90f32736e1ab294.setContent(html_64c02137fb50bf4bacf915e2b5de60c5);
+            
+        
+
+        circle_marker_0e2ddc10856988e871ae8d1d85748d60.bindPopup(popup_9aaf69941df54926f90f32736e1ab294)
+        ;
+
+        
+    
+    
+            circle_marker_0e2ddc10856988e871ae8d1d85748d60.bindTooltip(
+                `<div>
+                     Universitas Sultan Ageng Tirtayasa | DT:5,054 | PG:563
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5cfac997d47cb905cf479b1dcf8cdbf = L.circleMarker(
+                [-6.228, 106.816],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_d11946a12296a19c3fc5bcf8f89ab601 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b33992b6e6d05759117385dd8c81a93b = $(`<div id="html_b33992b6e6d05759117385dd8c81a93b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Upn "Veteran" Jakarta</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 25<br>           <b>Daya Tampung</b> : 2,091<br>           <b>Peminat 2025</b> : 33,458<br>           <b>Acceptance</b>   : 6.2%<br>           <b>Avg Rasio</b>    : 17.3x<br>           <b>Avg PG Est</b>   : 610         </div></div>`)[0];
+                popup_d11946a12296a19c3fc5bcf8f89ab601.setContent(html_b33992b6e6d05759117385dd8c81a93b);
+            
+        
+
+        circle_marker_f5cfac997d47cb905cf479b1dcf8cdbf.bindPopup(popup_d11946a12296a19c3fc5bcf8f89ab601)
+        ;
+
+        
+    
+    
+            circle_marker_f5cfac997d47cb905cf479b1dcf8cdbf.bindTooltip(
+                `<div>
+                     Upn "Veteran" Jakarta | DT:2,091 | PG:610
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca50d88c7d2890a0a71e8d460d6ed1d3 = L.circleMarker(
+                [-6.321, 107.338],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_adeca60c2fb6d759b155e5e1e7c1a6e4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_265dbbf0447d54e4dea130d6942fbac3 = $(`<div id="html_265dbbf0447d54e4dea130d6942fbac3" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Singaperbangsa Karawang</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 32<br>           <b>Daya Tampung</b> : 1,659<br>           <b>Peminat 2025</b> : 9,065<br>           <b>Acceptance</b>   : 18.3%<br>           <b>Avg Rasio</b>    : 5.4x<br>           <b>Avg PG Est</b>   : 559         </div></div>`)[0];
+                popup_adeca60c2fb6d759b155e5e1e7c1a6e4.setContent(html_265dbbf0447d54e4dea130d6942fbac3);
+            
+        
+
+        circle_marker_ca50d88c7d2890a0a71e8d460d6ed1d3.bindPopup(popup_adeca60c2fb6d759b155e5e1e7c1a6e4)
+        ;
+
+        
+    
+    
+            circle_marker_ca50d88c7d2890a0a71e8d460d6ed1d3.bindTooltip(
+                `<div>
+                     Universitas Singaperbangsa Karawang | DT:1,659 | PG:559
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef6756ee0e3f222e5c6a8890669099fa = L.circleMarker(
+                [-6.929, 107.618],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_bd39b85f5eeb3a4aad0179752060cd8f = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_84e32cae4183d5373adee882cfe002cc = $(`<div id="html_84e32cae4183d5373adee882cfe002cc" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isbi Bandung</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 12<br>           <b>Daya Tampung</b> : 321<br>           <b>Peminat 2025</b> : 1,449<br>           <b>Acceptance</b>   : 22.2%<br>           <b>Avg Rasio</b>    : 5.6x<br>           <b>Avg PG Est</b>   : 549         </div></div>`)[0];
+                popup_bd39b85f5eeb3a4aad0179752060cd8f.setContent(html_84e32cae4183d5373adee882cfe002cc);
+            
+        
+
+        circle_marker_ef6756ee0e3f222e5c6a8890669099fa.bindPopup(popup_bd39b85f5eeb3a4aad0179752060cd8f)
+        ;
+
+        
+    
+    
+            circle_marker_ef6756ee0e3f222e5c6a8890669099fa.bindTooltip(
+                `<div>
+                     Isbi Bandung | DT:321 | PG:549
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3d940246061eedbf2b69cc175f917e62 = L.circleMarker(
+                [-7.353, 108.22],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_d514119183507f7bdd2148f0ace55536 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_c2d18853810d6faf71a38328351e3116 = $(`<div id="html_c2d18853810d6faf71a38328351e3116" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Siliwangi</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 28<br>           <b>Daya Tampung</b> : 2,285<br>           <b>Peminat 2025</b> : 13,025<br>           <b>Acceptance</b>   : 17.5%<br>           <b>Avg Rasio</b>    : 6.5x<br>           <b>Avg PG Est</b>   : 575         </div></div>`)[0];
+                popup_d514119183507f7bdd2148f0ace55536.setContent(html_c2d18853810d6faf71a38328351e3116);
+            
+        
+
+        circle_marker_3d940246061eedbf2b69cc175f917e62.bindPopup(popup_d514119183507f7bdd2148f0ace55536)
+        ;
+
+        
+    
+    
+            circle_marker_3d940246061eedbf2b69cc175f917e62.bindTooltip(
+                `<div>
+                     Universitas Siliwangi | DT:2,285 | PG:575
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8507c6703e3787897508ab62d541a1a = L.circleMarker(
+                [-7.595, 110.218],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_95321e15956310a0eef3747b93d1bce0 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2853884bf41e2a8223315ac0c2a5d65e = $(`<div id="html_2853884bf41e2a8223315ac0c2a5d65e" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Tidar</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 27<br>           <b>Daya Tampung</b> : 2,248<br>           <b>Peminat 2025</b> : 12,360<br>           <b>Acceptance</b>   : 18.2%<br>           <b>Avg Rasio</b>    : 6.3x<br>           <b>Avg PG Est</b>   : 557         </div></div>`)[0];
+                popup_95321e15956310a0eef3747b93d1bce0.setContent(html_2853884bf41e2a8223315ac0c2a5d65e);
+            
+        
+
+        circle_marker_e8507c6703e3787897508ab62d541a1a.bindPopup(popup_95321e15956310a0eef3747b93d1bce0)
+        ;
+
+        
+    
+    
+            circle_marker_e8507c6703e3787897508ab62d541a1a.bindTooltip(
+                `<div>
+                     Universitas Tidar | DT:2,248 | PG:557
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3120dd13e8edac878aee111a8eea596d = L.circleMarker(
+                [-7.575, 110.827],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_c6e585172a0a3c9a2f159e79c577d8be = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3b46f44563e139ef50528c22e2a7ece6 = $(`<div id="html_3b46f44563e139ef50528c22e2a7ece6" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isi Surakarta</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 21<br>           <b>Daya Tampung</b> : 582<br>           <b>Peminat 2025</b> : 2,466<br>           <b>Acceptance</b>   : 23.6%<br>           <b>Avg Rasio</b>    : 4.3x<br>           <b>Avg PG Est</b>   : 543         </div></div>`)[0];
+                popup_c6e585172a0a3c9a2f159e79c577d8be.setContent(html_3b46f44563e139ef50528c22e2a7ece6);
+            
+        
+
+        circle_marker_3120dd13e8edac878aee111a8eea596d.bindPopup(popup_c6e585172a0a3c9a2f159e79c577d8be)
+        ;
+
+        
+    
+    
+            circle_marker_3120dd13e8edac878aee111a8eea596d.bindTooltip(
+                `<div>
+                     Isi Surakarta | DT:582 | PG:543
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3831868a4356354a6f33c848c2582573 = L.circleMarker(
+                [-7.813, 110.366],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_670004c0e7d532ba8a5f7201a1cf8a50 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2bf66c6cd42bd682f726c697b5a7b747 = $(`<div id="html_2bf66c6cd42bd682f726c697b5a7b747" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Upn "Veteran" Yogyakarta</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 21<br>           <b>Daya Tampung</b> : 2,877<br>           <b>Peminat 2025</b> : 34,669<br>           <b>Acceptance</b>   : 8.3%<br>           <b>Avg Rasio</b>    : 12.8x<br>           <b>Avg PG Est</b>   : 594         </div></div>`)[0];
+                popup_670004c0e7d532ba8a5f7201a1cf8a50.setContent(html_2bf66c6cd42bd682f726c697b5a7b747);
+            
+        
+
+        circle_marker_3831868a4356354a6f33c848c2582573.bindPopup(popup_670004c0e7d532ba8a5f7201a1cf8a50)
+        ;
+
+        
+    
+    
+            circle_marker_3831868a4356354a6f33c848c2582573.bindTooltip(
+                `<div>
+                     Upn "Veteran" Yogyakarta | DT:2,877 | PG:594
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84922cee5b632b282b5b3cdc9e7885f4 = L.circleMarker(
+                [-7.81, 110.376],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_91777a6fba8e5213f1491f50d658d7ee = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_0f5900c134154549d329d8f32a316782 = $(`<div id="html_0f5900c134154549d329d8f32a316782" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isi Yogyakarta</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 24<br>           <b>Daya Tampung</b> : 744<br>           <b>Peminat 2025</b> : 5,817<br>           <b>Acceptance</b>   : 12.8%<br>           <b>Avg Rasio</b>    : 7.3x<br>           <b>Avg PG Est</b>   : 562         </div></div>`)[0];
+                popup_91777a6fba8e5213f1491f50d658d7ee.setContent(html_0f5900c134154549d329d8f32a316782);
+            
+        
+
+        circle_marker_84922cee5b632b282b5b3cdc9e7885f4.bindPopup(popup_91777a6fba8e5213f1491f50d658d7ee)
+        ;
+
+        
+    
+    
+            circle_marker_84922cee5b632b282b5b3cdc9e7885f4.bindTooltip(
+                `<div>
+                     Isi Yogyakarta | DT:744 | PG:562
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_985437a254ac4ead0e6d39616a7dc1af = L.circleMarker(
+                [-6.964, 112.668],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_d284a30bb3426d62c7aef4dfee5a0c35 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_527270b85795be05033b0bf356545515 = $(`<div id="html_527270b85795be05033b0bf356545515" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Trunojoyo Madura</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 27<br>           <b>Daya Tampung</b> : 2,354<br>           <b>Peminat 2025</b> : 4,255<br>           <b>Acceptance</b>   : 55.3%<br>           <b>Avg Rasio</b>    : 1.8x<br>           <b>Avg PG Est</b>   : 595         </div></div>`)[0];
+                popup_d284a30bb3426d62c7aef4dfee5a0c35.setContent(html_527270b85795be05033b0bf356545515);
+            
+        
+
+        circle_marker_985437a254ac4ead0e6d39616a7dc1af.bindPopup(popup_d284a30bb3426d62c7aef4dfee5a0c35)
+        ;
+
+        
+    
+    
+            circle_marker_985437a254ac4ead0e6d39616a7dc1af.bindTooltip(
+                `<div>
+                     Universitas Trunojoyo Madura | DT:2,354 | PG:595
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8a34189fe629431afcf14009d7f27dc8 = L.circleMarker(
+                [-7.319, 112.73],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_0b3f4f3b4cb2f2e4dfdbb2756940d075 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a7cc96766a066d5ec646826b7faed77d = $(`<div id="html_a7cc96766a066d5ec646826b7faed77d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Upn "Veteran" Jawa Timur</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 29<br>           <b>Daya Tampung</b> : 2,724<br>           <b>Peminat 2025</b> : 20,517<br>           <b>Acceptance</b>   : 13.3%<br>           <b>Avg Rasio</b>    : 8.7x<br>           <b>Avg PG Est</b>   : 603         </div></div>`)[0];
+                popup_0b3f4f3b4cb2f2e4dfdbb2756940d075.setContent(html_a7cc96766a066d5ec646826b7faed77d);
+            
+        
+
+        circle_marker_8a34189fe629431afcf14009d7f27dc8.bindPopup(popup_0b3f4f3b4cb2f2e4dfdbb2756940d075)
+        ;
+
+        
+    
+    
+            circle_marker_8a34189fe629431afcf14009d7f27dc8.bindTooltip(
+                `<div>
+                     Upn "Veteran" Jawa Timur | DT:2,724 | PG:603
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2150e2fefdd3fd0f853ffa053da27354 = L.circleMarker(
+                [-2.209, 113.922],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_e398756941c9d9392327a0470950fdda = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_6da0e19cd6f36653bd527eaccd50d59d = $(`<div id="html_6da0e19cd6f36653bd527eaccd50d59d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Palangkaraya</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 44<br>           <b>Daya Tampung</b> : 1,746<br>           <b>Peminat 2025</b> : 7,183<br>           <b>Acceptance</b>   : 24.3%<br>           <b>Avg Rasio</b>    : 3.9x<br>           <b>Avg PG Est</b>   : 585         </div></div>`)[0];
+                popup_e398756941c9d9392327a0470950fdda.setContent(html_6da0e19cd6f36653bd527eaccd50d59d);
+            
+        
+
+        circle_marker_2150e2fefdd3fd0f853ffa053da27354.bindPopup(popup_e398756941c9d9392327a0470950fdda)
+        ;
+
+        
+    
+    
+            circle_marker_2150e2fefdd3fd0f853ffa053da27354.bindTooltip(
+                `<div>
+                     Universitas Palangkaraya | DT:1,746 | PG:585
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2360d04ae7d9b951014c83a5baf30ee1 = L.circleMarker(
+                [3.282, 117.583],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_6d98fe0aa0618309bf9e1d153c23de0b = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_36e323275badc9f6ca55e6eba6effb6b = $(`<div id="html_36e323275badc9f6ca55e6eba6effb6b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Borneo Tarakan</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 24<br>           <b>Daya Tampung</b> : 1,037<br>           <b>Peminat 2025</b> : 4,118<br>           <b>Acceptance</b>   : 25.2%<br>           <b>Avg Rasio</b>    : 4.4x<br>           <b>Avg PG Est</b>   : 562         </div></div>`)[0];
+                popup_6d98fe0aa0618309bf9e1d153c23de0b.setContent(html_36e323275badc9f6ca55e6eba6effb6b);
+            
+        
+
+        circle_marker_2360d04ae7d9b951014c83a5baf30ee1.bindPopup(popup_6d98fe0aa0618309bf9e1d153c23de0b)
+        ;
+
+        
+    
+    
+            circle_marker_2360d04ae7d9b951014c83a5baf30ee1.bindTooltip(
+                `<div>
+                     Universitas Borneo Tarakan | DT:1,037 | PG:562
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_06c70e1a58961ce31c36376f9806cb29 = L.circleMarker(
+                [-8.161, 115.088],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_0fd56640fad925eae6ba651ebc0857da = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_674117e9f96024662618db2f7dfa3fcf = $(`<div id="html_674117e9f96024662618db2f7dfa3fcf" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Pendidikan Ganesha</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 49<br>           <b>Daya Tampung</b> : 2,877<br>           <b>Peminat 2025</b> : 6,243<br>           <b>Acceptance</b>   : 46.1%<br>           <b>Avg Rasio</b>    : 2.1x<br>           <b>Avg PG Est</b>   : 570         </div></div>`)[0];
+                popup_0fd56640fad925eae6ba651ebc0857da.setContent(html_674117e9f96024662618db2f7dfa3fcf);
+            
+        
+
+        circle_marker_06c70e1a58961ce31c36376f9806cb29.bindPopup(popup_0fd56640fad925eae6ba651ebc0857da)
+        ;
+
+        
+    
+    
+            circle_marker_06c70e1a58961ce31c36376f9806cb29.bindTooltip(
+                `<div>
+                     Universitas Pendidikan Ganesha | DT:2,877 | PG:570
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a2df720568df8f26b45c55f80949089d = L.circleMarker(
+                [-8.661, 115.208],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_b9ba7d78affadcc0be201287a068e9f2 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_c1bf3d0a9e765fa9e72a6f99f948494b = $(`<div id="html_c1bf3d0a9e765fa9e72a6f99f948494b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isi Bali</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 19<br>           <b>Daya Tampung</b> : 638<br>           <b>Peminat 2025</b> : 763<br>           <b>Acceptance</b>   : 83.6%<br>           <b>Avg Rasio</b>    : 0.9x<br>           <b>Avg PG Est</b>   : 542         </div></div>`)[0];
+                popup_b9ba7d78affadcc0be201287a068e9f2.setContent(html_c1bf3d0a9e765fa9e72a6f99f948494b);
+            
+        
+
+        circle_marker_a2df720568df8f26b45c55f80949089d.bindPopup(popup_b9ba7d78affadcc0be201287a068e9f2)
+        ;
+
+        
+    
+    
+            circle_marker_a2df720568df8f26b45c55f80949089d.bindTooltip(
+                `<div>
+                     Isi Bali | DT:638 | PG:542
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd13656d7a3e770361fe016bb56b3d54 = L.circleMarker(
+                [-10.172, 123.601],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_f313970c486b88e8ea9d7f70c2a5be10 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_16e0759880354c20682fa23d22c30dc5 = $(`<div id="html_16e0759880354c20682fa23d22c30dc5" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Nusa Cendana</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 48<br>           <b>Daya Tampung</b> : 3,129<br>           <b>Peminat 2025</b> : 16,971<br>           <b>Acceptance</b>   : 18.4%<br>           <b>Avg Rasio</b>    : 5.9x<br>           <b>Avg PG Est</b>   : 557         </div></div>`)[0];
+                popup_f313970c486b88e8ea9d7f70c2a5be10.setContent(html_16e0759880354c20682fa23d22c30dc5);
+            
+        
+
+        circle_marker_dd13656d7a3e770361fe016bb56b3d54.bindPopup(popup_f313970c486b88e8ea9d7f70c2a5be10)
+        ;
+
+        
+    
+    
+            circle_marker_dd13656d7a3e770361fe016bb56b3d54.bindTooltip(
+                `<div>
+                     Universitas Nusa Cendana | DT:3,129 | PG:557
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_800b6e7ab263b4b01b2a968db4152908 = L.circleMarker(
+                [-9.453, 124.248],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_3edaf585f6a9ff40ca1859969eb8dd5c = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4839a94ae83da1f9da6e5c44eb038289 = $(`<div id="html_4839a94ae83da1f9da6e5c44eb038289" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Timor</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 17<br>           <b>Daya Tampung</b> : 1,068<br>           <b>Peminat 2025</b> : 1,710<br>           <b>Acceptance</b>   : 62.5%<br>           <b>Avg Rasio</b>    : 1.4x<br>           <b>Avg PG Est</b>   : 574         </div></div>`)[0];
+                popup_3edaf585f6a9ff40ca1859969eb8dd5c.setContent(html_4839a94ae83da1f9da6e5c44eb038289);
+            
+        
+
+        circle_marker_800b6e7ab263b4b01b2a968db4152908.bindPopup(popup_3edaf585f6a9ff40ca1859969eb8dd5c)
+        ;
+
+        
+    
+    
+            circle_marker_800b6e7ab263b4b01b2a968db4152908.bindTooltip(
+                `<div>
+                     Universitas Timor | DT:1,068 | PG:574
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b0eb825b8259b19d076c73e1aebccb0b = L.circleMarker(
+                [-5.18, 119.421],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_851fc9c864fad44170789564f08aa9b9 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e66d3f0661db2bdb86368f4d073dfe76 = $(`<div id="html_e66d3f0661db2bdb86368f4d073dfe76" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Institut Teknologi Bj. Habibie Sulawesi Selatan</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 18<br>           <b>Daya Tampung</b> : 520<br>           <b>Peminat 2025</b> : 664<br>           <b>Acceptance</b>   : 78.3%<br>           <b>Avg Rasio</b>    : 1.0x<br>           <b>Avg PG Est</b>   : 549         </div></div>`)[0];
+                popup_851fc9c864fad44170789564f08aa9b9.setContent(html_e66d3f0661db2bdb86368f4d073dfe76);
+            
+        
+
+        circle_marker_b0eb825b8259b19d076c73e1aebccb0b.bindPopup(popup_851fc9c864fad44170789564f08aa9b9)
+        ;
+
+        
+    
+    
+            circle_marker_b0eb825b8259b19d076c73e1aebccb0b.bindTooltip(
+                `<div>
+                     Institut Teknologi Bj. Habibie Sulawesi Selatan | DT:520 | PG:549
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c99cf5a42f8318e41a1492e5bb81c119 = L.circleMarker(
+                [-3.051, 119.068],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_de63140a9ccf8004a29bcf380034635f = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_31675c167de83bf5c30476b8ed16a470 = $(`<div id="html_31675c167de83bf5c30476b8ed16a470" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sulawesi Barat</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 37<br>           <b>Daya Tampung</b> : 1,377<br>           <b>Peminat 2025</b> : 5,638<br>           <b>Acceptance</b>   : 24.4%<br>           <b>Avg Rasio</b>    : 3.8x<br>           <b>Avg PG Est</b>   : 593         </div></div>`)[0];
+                popup_de63140a9ccf8004a29bcf380034635f.setContent(html_31675c167de83bf5c30476b8ed16a470);
+            
+        
+
+        circle_marker_c99cf5a42f8318e41a1492e5bb81c119.bindPopup(popup_de63140a9ccf8004a29bcf380034635f)
+        ;
+
+        
+    
+    
+            circle_marker_c99cf5a42f8318e41a1492e5bb81c119.bindTooltip(
+                `<div>
+                     Universitas Sulawesi Barat | DT:1,377 | PG:593
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84fae5e5e193b782e94c341fef03c9b2 = L.circleMarker(
+                [-4.056, 121.383],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_5db6c155cac832a03441fec6ef210f80 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f17b03f09548b8c5d792b91ca0bc0680 = $(`<div id="html_f17b03f09548b8c5d792b91ca0bc0680" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Sembilan Belas November Kolaka</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 30<br>           <b>Daya Tampung</b> : 1,018<br>           <b>Peminat 2025</b> : 1,058<br>           <b>Acceptance</b>   : 96.2%<br>           <b>Avg Rasio</b>    : 0.9x<br>           <b>Avg PG Est</b>   : 558         </div></div>`)[0];
+                popup_5db6c155cac832a03441fec6ef210f80.setContent(html_f17b03f09548b8c5d792b91ca0bc0680);
+            
+        
+
+        circle_marker_84fae5e5e193b782e94c341fef03c9b2.bindPopup(popup_5db6c155cac832a03441fec6ef210f80)
+        ;
+
+        
+    
+    
+            circle_marker_84fae5e5e193b782e94c341fef03c9b2.bindTooltip(
+                `<div>
+                     Universitas Sembilan Belas November Kolaka | DT:1,018 | PG:558
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3540209eb0531d5d91360197636c9bd4 = L.circleMarker(
+                [0.782, 127.38],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_a4ba23de2f1414d3b72e209aa18fb2ed = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_32a3667be783b0483c6c586be0ceeaf7 = $(`<div id="html_32a3667be783b0483c6c586be0ceeaf7" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Khairun</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 39<br>           <b>Daya Tampung</b> : 1,738<br>           <b>Peminat 2025</b> : 3,331<br>           <b>Acceptance</b>   : 52.2%<br>           <b>Avg Rasio</b>    : 1.7x<br>           <b>Avg PG Est</b>   : 603         </div></div>`)[0];
+                popup_a4ba23de2f1414d3b72e209aa18fb2ed.setContent(html_32a3667be783b0483c6c586be0ceeaf7);
+            
+        
+
+        circle_marker_3540209eb0531d5d91360197636c9bd4.bindPopup(popup_a4ba23de2f1414d3b72e209aa18fb2ed)
+        ;
+
+        
+    
+    
+            circle_marker_3540209eb0531d5d91360197636c9bd4.bindTooltip(
+                `<div>
+                     Universitas Khairun | DT:1,738 | PG:603
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2598bd0f3eac545fe4206d49cf5a472b = L.circleMarker(
+                [-2.588, 140.669],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_d2dc7f4e71fe4cef3ee2fae4166bfafa = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3d94b3385c4abdb4f3906cf26cbd0db9 = $(`<div id="html_3d94b3385c4abdb4f3906cf26cbd0db9" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Cenderawasih</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 50<br>           <b>Daya Tampung</b> : 2,268<br>           <b>Peminat 2025</b> : 2,032<br>           <b>Acceptance</b>   : 111.6%<br>           <b>Avg Rasio</b>    : 1.2x<br>           <b>Avg PG Est</b>   : 560         </div></div>`)[0];
+                popup_d2dc7f4e71fe4cef3ee2fae4166bfafa.setContent(html_3d94b3385c4abdb4f3906cf26cbd0db9);
+            
+        
+
+        circle_marker_2598bd0f3eac545fe4206d49cf5a472b.bindPopup(popup_d2dc7f4e71fe4cef3ee2fae4166bfafa)
+        ;
+
+        
+    
+    
+            circle_marker_2598bd0f3eac545fe4206d49cf5a472b.bindTooltip(
+                `<div>
+                     Universitas Cenderawasih | DT:2,268 | PG:560
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d77b256ee756325070db920b8397f415 = L.circleMarker(
+                [-8.493, 140.401],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_55f58d6057363a2ed556dcd752c0d2d8 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_37a6490273f6c66e84bb927684c54550 = $(`<div id="html_37a6490273f6c66e84bb927684c54550" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Musamus Merauke</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 31<br>           <b>Daya Tampung</b> : 1,278<br>           <b>Peminat 2025</b> : 475<br>           <b>Acceptance</b>   : 269.1%<br>           <b>Avg Rasio</b>    : 0.3x<br>           <b>Avg PG Est</b>   : 583         </div></div>`)[0];
+                popup_55f58d6057363a2ed556dcd752c0d2d8.setContent(html_37a6490273f6c66e84bb927684c54550);
+            
+        
+
+        circle_marker_d77b256ee756325070db920b8397f415.bindPopup(popup_55f58d6057363a2ed556dcd752c0d2d8)
+        ;
+
+        
+    
+    
+            circle_marker_d77b256ee756325070db920b8397f415.bindTooltip(
+                `<div>
+                     Universitas Musamus Merauke | DT:1,278 | PG:583
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e8d26ee8ca0d3b8e03b5f81d96cdf9a = L.circleMarker(
+                [-2.577, 140.65],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_5bf17d7847bddacdd36ac701d9b97d46 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_32bd2abec9ccfcce4278e3aa061d10c4 = $(`<div id="html_32bd2abec9ccfcce4278e3aa061d10c4" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Isbi Tanah Papua</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 5<br>           <b>Daya Tampung</b> : 70<br>           <b>Peminat 2025</b> : 9<br>           <b>Acceptance</b>   : 777.8%<br>           <b>Avg Rasio</b>    : 0.1x<br>           <b>Avg PG Est</b>   : 529         </div></div>`)[0];
+                popup_5bf17d7847bddacdd36ac701d9b97d46.setContent(html_32bd2abec9ccfcce4278e3aa061d10c4);
+            
+        
+
+        circle_marker_3e8d26ee8ca0d3b8e03b5f81d96cdf9a.bindPopup(popup_5bf17d7847bddacdd36ac701d9b97d46)
+        ;
+
+        
+    
+    
+            circle_marker_3e8d26ee8ca0d3b8e03b5f81d96cdf9a.bindTooltip(
+                `<div>
+                     Isbi Tanah Papua | DT:70 | PG:529
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0d530f510e6f485a6a4b8d214d1c29ca = L.circleMarker(
+                [-0.861, 134.082],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9FE1CB", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(feature_group_07457c20aaf7da9e8bea82c3231970a9);
+        
+    
+        var popup_786b279eaa0675bfbee7d93b0d9a5ed6 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e98b728a67252d5ed1f67e180d103379 = $(`<div id="html_e98b728a67252d5ed1f67e180d103379" style="width: 100.0%; height: 100.0%;">         <div style='font-family:Arial;min-width:240px'>           <b style='color:#0F6E56;font-size:13px'>             Universitas Papua</b><br>           <hr style='margin:4px 0'>           <b>Tier</b>         : Tier 3 — Local<br>           <b>Prodi SNBT</b>   : 38<br>           <b>Daya Tampung</b> : 1,068<br>           <b>Peminat 2025</b> : 347<br>           <b>Acceptance</b>   : 307.8%<br>           <b>Avg Rasio</b>    : 0.3x<br>           <b>Avg PG Est</b>   : 575         </div></div>`)[0];
+                popup_786b279eaa0675bfbee7d93b0d9a5ed6.setContent(html_e98b728a67252d5ed1f67e180d103379);
+            
+        
+
+        circle_marker_0d530f510e6f485a6a4b8d214d1c29ca.bindPopup(popup_786b279eaa0675bfbee7d93b0d9a5ed6)
+        ;
+
+        
+    
+    
+            circle_marker_0d530f510e6f485a6a4b8d214d1c29ca.bindTooltip(
+                `<div>
+                     Universitas Papua | DT:1,068 | PG:575
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_07457c20aaf7da9e8bea82c3231970a9.addTo(map_9a2b8403de11f68325a5ec05dc24b92b);
+        
+    
+            var layer_control_1e0f72e18b9df3202d65ee144d97b30f_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_12d39e530f6a617d35410589e7426a9c,
+                },
+                overlays :  {
+                    "Tier 1 \u2014 Elite" : feature_group_6eedf7a432c80777fd5835bd732bb2c7,
+                    "Tier 2 \u2014 Regional" : feature_group_3e35d8bbf076ce8280b8449b5cbbbf77,
+                    "Tier 3 \u2014 Local" : feature_group_07457c20aaf7da9e8bea82c3231970a9,
+                },
+            };
+            let layer_control_1e0f72e18b9df3202d65ee144d97b30f = L.control.layers(
+                layer_control_1e0f72e18b9df3202d65ee144d97b30f_layers.base_layers,
+                layer_control_1e0f72e18b9df3202d65ee144d97b30f_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_9a2b8403de11f68325a5ec05dc24b92b);
+
+        
+</script>
+</html>
